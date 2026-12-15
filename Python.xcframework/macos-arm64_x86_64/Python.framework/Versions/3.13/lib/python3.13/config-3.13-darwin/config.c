@@ -1,4 +1,4 @@
-/* Generated automatically from /Users/mikhutchinson/CascadeProjects/SwiftPython/Artifacts/security-0.7.0/cpython-input-final/python-src/Python-3.13.17/Modules/config.c.in by makesetup. */
+/* Generated automatically from /Users/mikhutchinson/.codex/worktrees/runtime-0-7-1/SwiftPython/Artifacts/qualification-0.7.1/cpython/python-src/Python-3.13.17/Modules/config.c.in by makesetup. */
 /* -*- C -*- ***********************************************
 Copyright (c) 2000, BeOpen.com.
 Copyright (c) 1995-2000, Corporation for National Research Initiatives.

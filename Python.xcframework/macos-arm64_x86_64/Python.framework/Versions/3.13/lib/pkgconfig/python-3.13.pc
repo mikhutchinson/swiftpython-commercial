@@ -1,5 +1,5 @@
 # See: man pkg-config
-prefix=/Users/mikhutchinson/CascadeProjects/SwiftPython/Artifacts/security-0.7.0/cpython-input-final/Frameworks/Python.framework/Versions/3.13
+prefix=/Users/mikhutchinson/.codex/worktrees/runtime-0-7-1/SwiftPython/Artifacts/qualification-0.7.1/cpython/Frameworks/Python.framework/Versions/3.13
 exec_prefix=${prefix}
 libdir=${exec_prefix}/lib
 includedir=${prefix}/include

@@ -8,16 +8,16 @@ SwiftPython includes Python 3.13, so your users do not need to install Python.
 
 [Get started](docs/api-guide/) · [Examples](Examples/) ·
 Product page: [SwiftPython](https://swiftpython.dev/) ·
-[Download 0.7.0](https://github.com/mikhutchinson/swiftpython-commercial/releases/tag/v0.7.0)
+[Download 0.7.1](https://github.com/mikhutchinson/swiftpython-commercial/releases/tag/v0.7.1)
 
 ## Make your first call
 
-Add the package in Xcode with **Exact Version** `0.7.0`, or use SwiftPM:
+Add the package in Xcode with **Exact Version** `0.7.1`, or use SwiftPM:
 
 ```swift
 .package(
     url: "https://github.com/mikhutchinson/swiftpython-commercial.git",
-    exact: "0.7.0"
+    exact: "0.7.1"
 )
 ```
 
@@ -73,6 +73,15 @@ Examples/IrisDemo/scripts/build_app.sh --open
 
 The example builders download their dependencies and create development apps
 that run offline. [See both examples and their prerequisites.](Examples/)
+
+## What’s new in 0.7.1
+
+SwiftPython now throws a conversion error if distinct Python dictionary keys would become equal in Swift. For example, converting `{'1': 10, 1: 20}` to `[String: Int]` reports the collision in both direct and process-pool execution. This also protects canonically equivalent Unicode keys and integers that round to the same floating-point value.
+
+- Typed dictionary and set conversions check for collisions in both directions.
+- Process pools preserve healthy workers after local conversion errors and reject invalid callback arguments and malformed responses.
+- Resource monitoring honors faster sampling intervals. Accelerator checks use current allocation reports, and retiring a worker clears stale usage.
+- The public Swift signatures and wire versions are unchanged from 0.7.0.
 
 ## What’s new in 0.7.0
 
@@ -141,7 +150,7 @@ orphan cleanup remains available. Public APIs are unchanged.
 Preview 1.1 fixes concurrent duplex writes, session completion and cleanup,
 and stale responses after worker replacement. Public APIs are unchanged. [Mac and iPad duplex benchmarks](https://swiftpython.dev/benchmarks/duplex/).
 
-Current release: `0.7.0`. [Distribution verification](docs/distribution-verification.md).
+Current release: `0.7.1`. [Distribution verification](docs/distribution-verification.md).
 
 ## Preview 1
 
