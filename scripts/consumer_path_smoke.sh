@@ -475,6 +475,7 @@ PY
         ditto "$REPO_DIR/SwiftPythonWorkerService.xcframework" \
             "$LOCAL_PACKAGE_DIR/SwiftPythonWorkerService.xcframework"
     fi
+    ditto "$REPO_DIR/Sources/SwiftPythonRuntimeLink" "$LOCAL_PACKAGE_DIR/Sources/SwiftPythonRuntimeLink"
     swift package --package-path "$LOCAL_PACKAGE_DIR" dump-package >/dev/null
 }
 

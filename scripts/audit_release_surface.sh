@@ -377,12 +377,21 @@ if payload != expected:
     )
 PY
 
+# SwiftPM 6.4 writes build-system metadata even for a manifest query.
+# Inspect the shipped tree read-only and keep all scratch files outside it.
+dump_manifest() (
+    local scratch
+    scratch="$(mktemp -d "${TMPDIR:-/tmp}/swiftpython-manifest.XXXXXXXX")"
+    trap 'rm -rf "$scratch"' EXIT
+    swift package --package-path "$1" --scratch-path "$scratch" dump-package
+)
+
 for example in IrisDemo ParticleShowcase
 do
     dump="$(
         SWIFTPYTHON_COMMERCIAL_PACKAGE_URL=https://example.invalid/swiftpython-commercial.git \
         SWIFTPYTHON_COMMERCIAL_PACKAGE_VERSION="$EXPECTED_VERSION" \
-        swift package --package-path "$REPO_DIR/Examples/$example" dump-package
+        dump_manifest "$REPO_DIR/Examples/$example"
     )"
     python3 - "$example" "$EXPECTED_VERSION" "$dump" <<'PY'
 import json
@@ -430,7 +439,7 @@ do
         "$resource_accessor" "${example_sources[@]}"
 done
 
-root_package="$(swift package --package-path "$REPO_DIR" dump-package)"
+root_package="$(dump_manifest "$REPO_DIR")"
 python3 - "$root_package" "$HOST_CONTRACT" <<'PY'
 import json
 import sys

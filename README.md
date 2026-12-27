@@ -8,16 +8,16 @@ SwiftPython includes Python 3.13, so your users do not need to install Python.
 
 [Get started](docs/api-guide/) · [Examples](Examples/) ·
 Product page: [SwiftPython](https://swiftpython.dev/) ·
-[Download 0.7.1](https://github.com/mikhutchinson/swiftpython-commercial/releases/tag/v0.7.1)
+[Download 0.7.2](https://github.com/mikhutchinson/swiftpython-commercial/releases/tag/v0.7.2)
 
 ## Make your first call
 
-Add the package in Xcode with **Exact Version** `0.7.1`, or use SwiftPM:
+Add the package in Xcode with **Exact Version** `0.7.2`, or use SwiftPM:
 
 ```swift
 .package(
     url: "https://github.com/mikhutchinson/swiftpython-commercial.git",
-    exact: "0.7.1"
+    exact: "0.7.2"
 )
 ```
 
@@ -73,6 +73,19 @@ Examples/IrisDemo/scripts/build_app.sh --open
 
 The example builders download their dependencies and create development apps
 that run offline. [See both examples and their prerequisites.](Examples/)
+
+## What’s new in 0.7.2
+
+SwiftPM 6.4 command-line apps can now load the bundled Python and SwiftPythonEngine frameworks with a standard `swift build`. The package supplies the dependency information Swift Build needs to find the frameworks beside your executable. No custom linker flags or environment variables are required. The four product names stay the same.
+
+Worker pools also have two new APIs.
+
+- Catch `ProcessPoolCapacityError` to distinguish a shortage of extension identities from a startup failure. Inspect the requested worker count, current reservations and cleanup status.
+- Pass a fresh `ProcessPoolDiagnostics` to the pool initializer for a bounded trace of acquisition, launch, replacement and command failures. The trace preserves construction and cleanup failures without retaining command text, paths or environment values.
+
+An unused reservation becomes available immediately when SwiftPython can prove that no launch was requested. A lost reply after dispatch still has an unknown outcome. Worker recovery never replays a submitted command.
+
+Update your exact pin to `0.7.2`. If you ship a sidecar, replace it with the matching `SwiftPythonWorker` from the complete SDK archive and rebuild your app.
 
 ## What’s new in 0.7.1
 
@@ -150,7 +163,7 @@ orphan cleanup remains available. Public APIs are unchanged.
 Preview 1.1 fixes concurrent duplex writes, session completion and cleanup,
 and stale responses after worker replacement. Public APIs are unchanged. [Mac and iPad duplex benchmarks](https://swiftpython.dev/benchmarks/duplex/).
 
-Current release: `0.7.1`. [Distribution verification](docs/distribution-verification.md).
+Current release: `0.7.2`. [Distribution verification](docs/distribution-verification.md).
 
 ## Preview 1
 

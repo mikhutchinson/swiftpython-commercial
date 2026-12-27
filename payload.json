@@ -6,7 +6,7 @@
         "minimumOS": "15.0",
         "platform": "macos",
         "sdks": [
-          "26.5"
+          "27.3"
         ]
       },
       {
@@ -14,7 +14,7 @@
         "minimumOS": "15.0",
         "platform": "macos",
         "sdks": [
-          "26.5"
+          "27.3"
         ]
       }
     ],
@@ -24,7 +24,7 @@
         "minimumOS": "15.0",
         "platform": "macos",
         "sdks": [
-          "26.5"
+          "27.3"
         ]
       },
       {
@@ -32,7 +32,7 @@
         "minimumOS": "15.0",
         "platform": "macos",
         "sdks": [
-          "26.5"
+          "27.3"
         ]
       }
     ],
@@ -42,7 +42,7 @@
         "minimumOS": "15.0",
         "platform": "macos",
         "sdks": [
-          "26.5"
+          "15.0"
         ]
       },
       {
@@ -50,7 +50,7 @@
         "minimumOS": "15.0",
         "platform": "macos",
         "sdks": [
-          "26.5"
+          "15.0"
         ]
       }
     ],
@@ -60,7 +60,7 @@
         "minimumOS": "15.0",
         "platform": "macos",
         "sdks": [
-          "26.5"
+          "27.3"
         ]
       },
       {
@@ -68,7 +68,7 @@
         "minimumOS": "15.0",
         "platform": "macos",
         "sdks": [
-          "26.5"
+          "27.3"
         ]
       }
     ],
@@ -78,7 +78,7 @@
         "minimumOS": "15.0",
         "platform": "macos",
         "sdks": [
-          "26.5"
+          "27.3"
         ]
       },
       {
@@ -86,7 +86,7 @@
         "minimumOS": "15.0",
         "platform": "macos",
         "sdks": [
-          "26.5"
+          "27.3"
         ]
       }
     ],
@@ -96,7 +96,7 @@
         "minimumOS": "15.0",
         "platform": "macos",
         "sdks": [
-          "26.5"
+          "27.3"
         ]
       },
       {
@@ -104,7 +104,7 @@
         "minimumOS": "15.0",
         "platform": "macos",
         "sdks": [
-          "26.5"
+          "27.3"
         ]
       }
     ],
@@ -114,7 +114,7 @@
         "minimumOS": "15.0",
         "platform": "macos",
         "sdks": [
-          "26.5"
+          "15.0"
         ]
       },
       {
@@ -122,7 +122,7 @@
         "minimumOS": "15.0",
         "platform": "macos",
         "sdks": [
-          "26.5"
+          "15.0"
         ]
       }
     ],
@@ -132,7 +132,7 @@
         "minimumOS": "15.0",
         "platform": "macos",
         "sdks": [
-          "26.5"
+          "27.3"
         ]
       },
       {
@@ -140,7 +140,7 @@
         "minimumOS": "15.0",
         "platform": "macos",
         "sdks": [
-          "26.5"
+          "27.3"
         ]
       }
     ]
@@ -340,8 +340,8 @@
       "Python.xcframework/macos-arm64_x86_64/Python.framework/Versions/3.13/Python": {
         "kind": "file",
         "mode": 493,
-        "sha256": "56d03f4b915ed289f9ac3ecae14ba242e04c485b00e90eca59996fd24fdaa5fb",
-        "size": 13767552
+        "sha256": "037328fb7b6a4b118be5d9b1a1f51b8a3830d7d6f9ce90d31d187fa4e8a537b8",
+        "size": 13652704
       },
       "Python.xcframework/macos-arm64_x86_64/Python.framework/Versions/3.13/Resources": {
         "kind": "directory",
@@ -390,7 +390,7 @@
       "Python.xcframework/macos-arm64_x86_64/Python.framework/Versions/3.13/Resources/swiftpython-runtime-build.json": {
         "kind": "file",
         "mode": 420,
-        "sha256": "366ba2e46ad0e25ee28908a710e329b2860d0cf917438b05e57ca937437cc766",
+        "sha256": "a9475951db05010bc111de3a32beec60179a20324d572f8e1f9a7620017e8296",
         "size": 254501
       },
       "Python.xcframework/macos-arm64_x86_64/Python.framework/Versions/3.13/_CodeSignature": {
@@ -400,7 +400,7 @@
       "Python.xcframework/macos-arm64_x86_64/Python.framework/Versions/3.13/_CodeSignature/CodeResources": {
         "kind": "file",
         "mode": 420,
-        "sha256": "ffc5546656f37449278d1ed9571f45193d7a01ad825cf694662ebd2b8483ea7c",
+        "sha256": "3b7bf88f68ddb0e1ba212f4d2cfc50f305526db57eaeedb0f29d6fe793832111",
         "size": 244553
       },
       "Python.xcframework/macos-arm64_x86_64/Python.framework/Versions/3.13/bin": {
@@ -410,7 +410,7 @@
       "Python.xcframework/macos-arm64_x86_64/Python.framework/Versions/3.13/bin/python3.13": {
         "kind": "file",
         "mode": 493,
-        "sha256": "5621c00fc9964ada5cd67cb6511a8e4b457ee9b68ec19f4a026c509ab55e6df5",
+        "sha256": "eac26392319a1dbbd41a0db9868e5b8dce2eb08043ee5501e5c69dea68b2fd1c",
         "size": 119376
       },
       "Python.xcframework/macos-arm64_x86_64/Python.framework/Versions/3.13/etc": {
@@ -2046,13 +2046,13 @@
       "Python.xcframework/macos-arm64_x86_64/Python.framework/Versions/3.13/lib/libcrypto.3.dylib": {
         "kind": "file",
         "mode": 493,
-        "sha256": "083e3d11b271fe5b1d9a313a30394c646cc5d1652c311824d9b93142d420c631",
+        "sha256": "4cee47ec563e2ab201f680b377989ec8b13c1af61ff5d80f824973a607056394",
         "size": 10347088
       },
       "Python.xcframework/macos-arm64_x86_64/Python.framework/Versions/3.13/lib/liblzma.5.dylib": {
         "kind": "file",
         "mode": 493,
-        "sha256": "34ff33c13212ff373955c7238e941db1fdba645e976f84f5fa1f0cf33c69f578",
+        "sha256": "860444aaad4294df4592d3b807faab8b63ff712c81f1f2333cd9102b1cfee612",
         "size": 429888
       },
       "Python.xcframework/macos-arm64_x86_64/Python.framework/Versions/3.13/lib/libpython3.13.dylib": {
@@ -2062,13 +2062,13 @@
       "Python.xcframework/macos-arm64_x86_64/Python.framework/Versions/3.13/lib/libsqlite3.0.dylib": {
         "kind": "file",
         "mode": 493,
-        "sha256": "5897e7dbb90b4f9dd67b3fe904c509d5dccfe9a4f0140c69e54fcd946bd650ef",
-        "size": 3282832
+        "sha256": "15af972a45c1e7682bfe607e64bb19f3573e0773ff47a26d6684ee7575ed2eb1",
+        "size": 3299216
       },
       "Python.xcframework/macos-arm64_x86_64/Python.framework/Versions/3.13/lib/libssl.3.dylib": {
         "kind": "file",
         "mode": 493,
-        "sha256": "199f5d029df47a80b99f45d1032f7ee5c8a5116c20204df4bac1b327ef45d834",
+        "sha256": "a153d12730452db72ebc2beebf67687c2a4680325b0cedc5683945e4e0569977",
         "size": 1980480
       },
       "Python.xcframework/macos-arm64_x86_64/Python.framework/Versions/3.13/lib/pkgconfig": {
@@ -2078,14 +2078,14 @@
       "Python.xcframework/macos-arm64_x86_64/Python.framework/Versions/3.13/lib/pkgconfig/python-3.13-embed.pc": {
         "kind": "file",
         "mode": 420,
-        "sha256": "554255d1a5add59097d7763a14223ac833ac43ba5f4000ff50929919e5b061c5",
-        "size": 446
+        "sha256": "7a6bf28f404f1fd3216c60a38ce40f9dcad9f1ccaae15d4d458d1e38f6319c39",
+        "size": 423
       },
       "Python.xcframework/macos-arm64_x86_64/Python.framework/Versions/3.13/lib/pkgconfig/python-3.13.pc": {
         "kind": "file",
         "mode": 420,
-        "sha256": "3fdc5493691362ae6300252b9e68a3694427299ef62dfc385fe9203395e0c6ca",
-        "size": 432
+        "sha256": "44bc6d9a22ce665bfb056b07dcf1c4cfd2e4c1bf816010dde9e8dffa03458637",
+        "size": 409
       },
       "Python.xcframework/macos-arm64_x86_64/Python.framework/Versions/3.13/lib/python3.13": {
         "kind": "directory",
@@ -2268,8 +2268,8 @@
       "Python.xcframework/macos-arm64_x86_64/Python.framework/Versions/3.13/lib/python3.13/__pycache__/_sysconfigdata__darwin_darwin.cpython-313.pyc": {
         "kind": "file",
         "mode": 420,
-        "sha256": "6b660a231e24e51e76dfbd568ceceb0d9693ce80278af04646341a4a694e854e",
-        "size": 87568
+        "sha256": "6664cbf05fc2eeb5d1dca1120800247b9070d6c24d5749f94d7bf56e6c85fce4",
+        "size": 83030
       },
       "Python.xcframework/macos-arm64_x86_64/Python.framework/Versions/3.13/lib/python3.13/__pycache__/_threading_local.cpython-313.pyc": {
         "kind": "file",
@@ -3488,8 +3488,8 @@
       "Python.xcframework/macos-arm64_x86_64/Python.framework/Versions/3.13/lib/python3.13/_sysconfigdata__darwin_darwin.py": {
         "kind": "file",
         "mode": 420,
-        "sha256": "1f0a4772d45d6724b13e974b2a66f90e649528b95d78b16e966983d8c8e4bcd5",
-        "size": 77735
+        "sha256": "b90951ebeb1ca16557437a1f7beecf97987b8cc8c711938a3005acf17378065c",
+        "size": 72606
       },
       "Python.xcframework/macos-arm64_x86_64/Python.framework/Versions/3.13/lib/python3.13/_threading_local.py": {
         "kind": "file",
@@ -4106,8 +4106,8 @@
       "Python.xcframework/macos-arm64_x86_64/Python.framework/Versions/3.13/lib/python3.13/config-3.13-darwin/Makefile": {
         "kind": "file",
         "mode": 420,
-        "sha256": "226c10a90899fce6ad7cd5701907f5fb53efd7b3741e5001a43fbc7f935efdd1",
-        "size": 212205
+        "sha256": "36c80ceef8684da8501a3a0163c4f4170ce54ca42d2b6605f727b926e56be961",
+        "size": 211561
       },
       "Python.xcframework/macos-arm64_x86_64/Python.framework/Versions/3.13/lib/python3.13/config-3.13-darwin/Setup": {
         "kind": "file",
@@ -4140,14 +4140,14 @@
       "Python.xcframework/macos-arm64_x86_64/Python.framework/Versions/3.13/lib/python3.13/config-3.13-darwin/__pycache__/python-config.cpython-313.pyc": {
         "kind": "file",
         "mode": 420,
-        "sha256": "26a59ae9d2c6c6bb107b6887be24a5adfc115ac188909da3f9c64e3418c00de1",
+        "sha256": "6af1ab5f9863e35d8afc2b42f7ec178013722053212f9a75c7a74f1b5e6fceee",
         "size": 3303
       },
       "Python.xcframework/macos-arm64_x86_64/Python.framework/Versions/3.13/lib/python3.13/config-3.13-darwin/config.c": {
         "kind": "file",
         "mode": 420,
-        "sha256": "8920be428ef336af7ff4b33a7526a7d6aa61ae68fc54a5b8b257083414896bda",
-        "size": 3705
+        "sha256": "aa579f8e8028bcda414ca446e041772694b13d848f3cdb51bb4b6bd15b815893",
+        "size": 3682
       },
       "Python.xcframework/macos-arm64_x86_64/Python.framework/Versions/3.13/lib/python3.13/config-3.13-darwin/config.c.in": {
         "kind": "file",
@@ -4174,8 +4174,8 @@
       "Python.xcframework/macos-arm64_x86_64/Python.framework/Versions/3.13/lib/python3.13/config-3.13-darwin/python-config.py": {
         "kind": "file",
         "mode": 493,
-        "sha256": "b89f3a01be77bc413f439cc668d6bcaadd601a395dea91d2388319c574053447",
-        "size": 2204
+        "sha256": "0c86855fa67521f797f9ab3179e2473db6fbbdcbba9428c9da69128cc2000e67",
+        "size": 2181
       },
       "Python.xcframework/macos-arm64_x86_64/Python.framework/Versions/3.13/lib/python3.13/configparser.py": {
         "kind": "file",
@@ -7066,404 +7066,404 @@
       "Python.xcframework/macos-arm64_x86_64/Python.framework/Versions/3.13/lib/python3.13/lib-dynload/_asyncio.cpython-313-darwin.so": {
         "kind": "file",
         "mode": 493,
-        "sha256": "1525c2c19f1f9d02bbaf110fcdd1262267b7e065c0ccb71795e7eaf71ff9b3f4",
-        "size": 259360
+        "sha256": "1b0c5b4a376039afe362002d55f17c344e523868d4d58bb77f6a597c87c385b1",
+        "size": 259312
       },
       "Python.xcframework/macos-arm64_x86_64/Python.framework/Versions/3.13/lib/python3.13/lib-dynload/_bisect.cpython-313-darwin.so": {
         "kind": "file",
         "mode": 493,
-        "sha256": "3df4b08abe22ef6b10d6d6552b350b43abd1d36b60ad4ef9e7b49c796cd702be",
-        "size": 137808
+        "sha256": "c54f19df6bc10824c770f6cdbdd227c6e63ee23c076a4160e0ae5ae5b55ee5c4",
+        "size": 137776
       },
       "Python.xcframework/macos-arm64_x86_64/Python.framework/Versions/3.13/lib/python3.13/lib-dynload/_blake2.cpython-313-darwin.so": {
         "kind": "file",
         "mode": 493,
-        "sha256": "a195f258ea5f7dea3af7496fce63785ecbbbf0b50a74f98257c260ffef22d35c",
-        "size": 190272
+        "sha256": "2028b5de395b579b407ea85e8f26adb9062d986a175452102009da5757404b19",
+        "size": 190224
       },
       "Python.xcframework/macos-arm64_x86_64/Python.framework/Versions/3.13/lib/python3.13/lib-dynload/_bz2.cpython-313-darwin.so": {
         "kind": "file",
         "mode": 493,
-        "sha256": "2e63d1f706675e15a26253ca9356a4b1ee9ed53c98f353c6bd5610ca2d18227d",
-        "size": 140512
+        "sha256": "fd5460a2f988933223f77a534691b626bbcffced85769bea4eecd08839b2c23e",
+        "size": 140464
       },
       "Python.xcframework/macos-arm64_x86_64/Python.framework/Versions/3.13/lib/python3.13/lib-dynload/_codecs_cn.cpython-313-darwin.so": {
         "kind": "file",
         "mode": 493,
-        "sha256": "393b61b379d0a14add4090441349778e7ab4e59864765e34b87874dcfd15f4a7",
-        "size": 384080
+        "sha256": "88693809c2d2982d821641aa1fdb898d8b37b1f9d88c28b2b858edb24356576c",
+        "size": 384032
       },
       "Python.xcframework/macos-arm64_x86_64/Python.framework/Versions/3.13/lib/python3.13/lib-dynload/_codecs_hk.cpython-313-darwin.so": {
         "kind": "file",
         "mode": 493,
-        "sha256": "1d6b0c59133ca70b4f8fb9e5eefbae1a573b1e4aabb5150fc425b7f80428a14f",
-        "size": 400064
+        "sha256": "16af1034223e5e230f4d3e31d114e71cfa30f572df31ae5ce8eb009666595f78",
+        "size": 400032
       },
       "Python.xcframework/macos-arm64_x86_64/Python.framework/Versions/3.13/lib/python3.13/lib-dynload/_codecs_iso2022.cpython-313-darwin.so": {
         "kind": "file",
         "mode": 493,
-        "sha256": "806b682d95906aa263d98f9f1a541a522c6524bb4bf145dd6ff7fe05c9efc83f",
-        "size": 158080
+        "sha256": "7d8dcae6917cbf0faa15a7b8a513cad45b8dcb1ed331ff4af98350498c6e40f8",
+        "size": 158048
       },
       "Python.xcframework/macos-arm64_x86_64/Python.framework/Versions/3.13/lib/python3.13/lib-dynload/_codecs_jp.cpython-313-darwin.so": {
         "kind": "file",
         "mode": 493,
-        "sha256": "68bd6a7b0f3956d66b263a871a1de118618117e0635b767c636de7400d277463",
-        "size": 598400
+        "sha256": "eb45dafd5ea263aba44c9c89abd2f571055cd8a34ced8dfa681d60e94deadce5",
+        "size": 598368
       },
       "Python.xcframework/macos-arm64_x86_64/Python.framework/Versions/3.13/lib/python3.13/lib-dynload/_codecs_kr.cpython-313-darwin.so": {
         "kind": "file",
         "mode": 493,
-        "sha256": "4cac0dcb57dff921c849a3f8fef97261f0a8b3ec154f9d64d4ae7108bc7a488f",
-        "size": 351152
+        "sha256": "f6d891fab926e8b59506bbb206ee3b451b833cb1c5dff1e65b7b7889ffc40c14",
+        "size": 351104
       },
       "Python.xcframework/macos-arm64_x86_64/Python.framework/Versions/3.13/lib/python3.13/lib-dynload/_codecs_tw.cpython-313-darwin.so": {
         "kind": "file",
         "mode": 493,
-        "sha256": "8ebc95cc077be90dc6a289a4efd508a48fecba657709a9c4b06890740d93bcaf",
-        "size": 333936
+        "sha256": "0d2d219337cee4f70ace2a7cebda0b1a6227347e19887863ef4f83d50d46f052",
+        "size": 333888
       },
       "Python.xcframework/macos-arm64_x86_64/Python.framework/Versions/3.13/lib/python3.13/lib-dynload/_contextvars.cpython-313-darwin.so": {
         "kind": "file",
         "mode": 493,
-        "sha256": "a615a74064b1e50cc70005718f6226e9e0a0944dd167dbaea8a37ddf1fd069af",
-        "size": 118432
+        "sha256": "66863619b4332e9fd749484995cd67e94d602358ea87572247928e6511446289",
+        "size": 118400
       },
       "Python.xcframework/macos-arm64_x86_64/Python.framework/Versions/3.13/lib/python3.13/lib-dynload/_csv.cpython-313-darwin.so": {
         "kind": "file",
         "mode": 493,
-        "sha256": "d968693cdaa09f6ee3e8072d5edd083832e79d8a182628d0f51fa841076292c7",
-        "size": 176464
+        "sha256": "a67c1ce1dd4358fba6906940cd7a4f940dfa750771a8e706998ba044edbb053d",
+        "size": 176432
       },
       "Python.xcframework/macos-arm64_x86_64/Python.framework/Versions/3.13/lib/python3.13/lib-dynload/_ctypes.cpython-313-darwin.so": {
         "kind": "file",
         "mode": 493,
-        "sha256": "a21c5a7449d3950459d5cb2aeba4a65fd74ff0f80aa258237c4a72b6425fe693",
-        "size": 394960
+        "sha256": "23a53e9e2de81da823adc0869656de3be4954d55667caee420c38b1074e28acf",
+        "size": 394928
       },
       "Python.xcframework/macos-arm64_x86_64/Python.framework/Versions/3.13/lib/python3.13/lib-dynload/_ctypes_test.cpython-313-darwin.so": {
         "kind": "file",
         "mode": 493,
-        "sha256": "6fb39731f0d7613ad493489d1ece8c9f99dbe7bf45726f2a99663e0438189e49",
-        "size": 163248
+        "sha256": "a6ef7e4d7b497efe7afe853f17c09e51ee29ed23c2e6b02c4e18e73579619f79",
+        "size": 163200
       },
       "Python.xcframework/macos-arm64_x86_64/Python.framework/Versions/3.13/lib/python3.13/lib-dynload/_curses.cpython-313-darwin.so": {
         "kind": "file",
         "mode": 493,
-        "sha256": "47225bcbaa0e3e43e3d65155a02896dc1a2d88d99664c52ffbf34f16b3a33ea8",
-        "size": 398192
+        "sha256": "9f3059a5f189633443668152ed10f9df3da7e86216ed616a7e23b685155980db",
+        "size": 398144
       },
       "Python.xcframework/macos-arm64_x86_64/Python.framework/Versions/3.13/lib/python3.13/lib-dynload/_curses_panel.cpython-313-darwin.so": {
         "kind": "file",
         "mode": 493,
-        "sha256": "710a84e6659857d6015fe14f152f21b5210d4630002025085de8b05b3b866d3b",
-        "size": 141312
+        "sha256": "aace4ff3a49e0ae8b9b0d1eda475a95fa468ae5be092db07ad0e385704c9d8e2",
+        "size": 141264
       },
       "Python.xcframework/macos-arm64_x86_64/Python.framework/Versions/3.13/lib/python3.13/lib-dynload/_datetime.cpython-313-darwin.so": {
         "kind": "file",
         "mode": 493,
-        "sha256": "fd13f7cb5decb85fdb26c8980a86e44020effe00d2d3332d9c33bab5dd06d55a",
-        "size": 329328
+        "sha256": "c18b3ff9a5eccff990d5ecfae09cae137cf28f0d000e15096979a063ada6be8c",
+        "size": 329280
       },
       "Python.xcframework/macos-arm64_x86_64/Python.framework/Versions/3.13/lib/python3.13/lib-dynload/_dbm.cpython-313-darwin.so": {
         "kind": "file",
         "mode": 493,
-        "sha256": "85d498c4ddb8a7cba752eb10088d8580ce357a66c3d490b44bcffee1a29ce4a5",
-        "size": 139904
+        "sha256": "8f9c942ce6d4250ce8d31e852f8dc8cecad469ad2b0883262bf7a754895ca9eb",
+        "size": 139856
       },
       "Python.xcframework/macos-arm64_x86_64/Python.framework/Versions/3.13/lib/python3.13/lib-dynload/_decimal.cpython-313-darwin.so": {
         "kind": "file",
         "mode": 493,
-        "sha256": "fac95021e94f449e3f4b320ae2779766c059b1d99bbe133d2b26b54162a570e6",
-        "size": 765168
+        "sha256": "b15f891965fd6f0209321915255add05af44ca37e56ea7c1a949c9a37c60cbc9",
+        "size": 765024
       },
       "Python.xcframework/macos-arm64_x86_64/Python.framework/Versions/3.13/lib/python3.13/lib-dynload/_elementtree.cpython-313-darwin.so": {
         "kind": "file",
         "mode": 493,
-        "sha256": "e749f9e0cfcd33ac9632e21de98208e2684a91c61617aeeb5149723485c385a6",
-        "size": 274704
+        "sha256": "1eee86e831c901e51d0e6c3c657eb8f10fcde6cb1d0ad2233c3c00646dd03867",
+        "size": 274656
       },
       "Python.xcframework/macos-arm64_x86_64/Python.framework/Versions/3.13/lib/python3.13/lib-dynload/_hashlib.cpython-313-darwin.so": {
         "kind": "file",
         "mode": 493,
-        "sha256": "1d365e1581acfe9910d944b802f74f7b218577c8426e78f2771d0e9857f78e77",
-        "size": 219232
+        "sha256": "44652d1a27a2c19ae5d336c2783089ff4f080d207680e9143793004ec5ab2797",
+        "size": 219184
       },
       "Python.xcframework/macos-arm64_x86_64/Python.framework/Versions/3.13/lib/python3.13/lib-dynload/_heapq.cpython-313-darwin.so": {
         "kind": "file",
         "mode": 493,
-        "sha256": "3e3cba548c5e7366c6500c2f5e34dcc2944e59cc188a4b97ec459f18854e5677",
-        "size": 136848
+        "sha256": "63bf58cf541eedd0fa2d73796f317cd68ae043f6fe2210da87669d944436a274",
+        "size": 136816
       },
       "Python.xcframework/macos-arm64_x86_64/Python.framework/Versions/3.13/lib/python3.13/lib-dynload/_interpchannels.cpython-313-darwin.so": {
         "kind": "file",
         "mode": 493,
-        "sha256": "ff580ccf58b88fe7e4de8c46850f6b1e8d2e025b8200c31b2682e0d44bb13956",
-        "size": 178768
+        "sha256": "425d337ffcc1460dacda9b9038b0a908f7e3c64c7260d75e7242e1b288a7940e",
+        "size": 178720
       },
       "Python.xcframework/macos-arm64_x86_64/Python.framework/Versions/3.13/lib/python3.13/lib-dynload/_interpqueues.cpython-313-darwin.so": {
         "kind": "file",
         "mode": 493,
-        "sha256": "67576853a48292ab6ce115edc26fbf5fd2a10b2de4df46cd6c85b182f08cfae8",
-        "size": 158592
+        "sha256": "a93e6bebb635d36d2d71ee1eb8152655d0e64e1ac5d8e707eafb4c20092f4e8a",
+        "size": 158544
       },
       "Python.xcframework/macos-arm64_x86_64/Python.framework/Versions/3.13/lib/python3.13/lib-dynload/_interpreters.cpython-313-darwin.so": {
         "kind": "file",
         "mode": 493,
-        "sha256": "5ea617eadc448234af22cceff41e99804d054026f2e5c5cb1ed44999b4d87de7",
-        "size": 179408
+        "sha256": "07776094f66d24f763e0175f7a56aa75ca1b34b9335b930c1fbfc43948f13cf7",
+        "size": 179376
       },
       "Python.xcframework/macos-arm64_x86_64/Python.framework/Versions/3.13/lib/python3.13/lib-dynload/_json.cpython-313-darwin.so": {
         "kind": "file",
         "mode": 493,
-        "sha256": "9f4f882cafd3f9299abb1c89673b0325b48bbec4eff0865d0a46eb00c838ce07",
-        "size": 191248
+        "sha256": "96002e30431b5932b0e35890039e063f37acd967d79313175aa487bf30d34d84",
+        "size": 191216
       },
       "Python.xcframework/macos-arm64_x86_64/Python.framework/Versions/3.13/lib/python3.13/lib-dynload/_lsprof.cpython-313-darwin.so": {
         "kind": "file",
         "mode": 493,
-        "sha256": "b73595a19d3c01c858a0b70689cd31ff82d306e7cd20748cea29a5bb490e8b47",
-        "size": 157056
+        "sha256": "b3524fb56c1606a2ef2d03e6d581ff67f4ebf5dc63af460a8b213eac52c7e5d7",
+        "size": 157024
       },
       "Python.xcframework/macos-arm64_x86_64/Python.framework/Versions/3.13/lib/python3.13/lib-dynload/_lzma.cpython-313-darwin.so": {
         "kind": "file",
         "mode": 493,
-        "sha256": "8212bf35ba875bdb3262953a65a2b25ced0b019130634949e1bea7e3dc436491",
-        "size": 177424
+        "sha256": "31a0c827d88fbccffb1401f5291a2b3f4a7e9b0fb1be6b56dd2349c233757ee9",
+        "size": 177376
       },
       "Python.xcframework/macos-arm64_x86_64/Python.framework/Versions/3.13/lib/python3.13/lib-dynload/_md5.cpython-313-darwin.so": {
         "kind": "file",
         "mode": 493,
-        "sha256": "92722ffdd49b840019fd362e41647f66c93b1373eb59a91d5ebadf4204587b2b",
-        "size": 139184
+        "sha256": "3b75fa3f34855298f3fb9e4df4ed59e7032760b90e43b2dbe05d3559eaea79db",
+        "size": 139136
       },
       "Python.xcframework/macos-arm64_x86_64/Python.framework/Versions/3.13/lib/python3.13/lib-dynload/_multibytecodec.cpython-313-darwin.so": {
         "kind": "file",
         "mode": 493,
-        "sha256": "96443ceeb6ac12a342cf9f8346b4426001dfdb69dac8e4a1b9e41a0e40686ff8",
-        "size": 200240
+        "sha256": "f4ff2a5105ad1cd283aa73171072726f33e29a65636b039233f7cb62a636fc5e",
+        "size": 200192
       },
       "Python.xcframework/macos-arm64_x86_64/Python.framework/Versions/3.13/lib/python3.13/lib-dynload/_multiprocessing.cpython-313-darwin.so": {
         "kind": "file",
         "mode": 493,
-        "sha256": "ecbcf90d420422ccbe3857ec0231b00b385eefd328782fa319c933d1f1f05acf",
-        "size": 161248
+        "sha256": "449b2bc0a305ee022e31a9eb09be65bc82c62c473dde4c66a9246f72e238579d",
+        "size": 161216
       },
       "Python.xcframework/macos-arm64_x86_64/Python.framework/Versions/3.13/lib/python3.13/lib-dynload/_opcode.cpython-313-darwin.so": {
         "kind": "file",
         "mode": 493,
-        "sha256": "69a2f3aad33633ced4579eb73c9487617b633ef21008061ec07169e9ea450e20",
-        "size": 141296
+        "sha256": "1c944f054f3a5366edc6a589a20b410aaf581e699ef08c49f78817683a210f5d",
+        "size": 141248
       },
       "Python.xcframework/macos-arm64_x86_64/Python.framework/Versions/3.13/lib/python3.13/lib-dynload/_pickle.cpython-313-darwin.so": {
         "kind": "file",
         "mode": 493,
-        "sha256": "c194b3086c3795c2da0fc8f52d79f919d835dc3a757fcad291e23427978319cf",
-        "size": 357104
+        "sha256": "ec7c930aa4b0347ebb7f1b12414106ef5e91b1b8b06615b29e1d63fed920e061",
+        "size": 357072
       },
       "Python.xcframework/macos-arm64_x86_64/Python.framework/Versions/3.13/lib/python3.13/lib-dynload/_posixshmem.cpython-313-darwin.so": {
         "kind": "file",
         "mode": 493,
-        "sha256": "55beaaea413df04f4e074fa12682472216aac9f5088edb1bac458f503409ef17",
-        "size": 139184
+        "sha256": "18b7348f9bc1c3ba13a29eb428bafaf547d4454b8647b762854ad7b4795139c1",
+        "size": 139136
       },
       "Python.xcframework/macos-arm64_x86_64/Python.framework/Versions/3.13/lib/python3.13/lib-dynload/_posixsubprocess.cpython-313-darwin.so": {
         "kind": "file",
         "mode": 493,
-        "sha256": "3dd8380b535fc5a92b59c61f285289bfd7b2f43413bc006818354eedc1e2500b",
-        "size": 139088
+        "sha256": "ad77f98c3c74536f91ccf80bb5c8e4f6d244f25a18bbc1de55efc18e83e97348",
+        "size": 139040
       },
       "Python.xcframework/macos-arm64_x86_64/Python.framework/Versions/3.13/lib/python3.13/lib-dynload/_queue.cpython-313-darwin.so": {
         "kind": "file",
         "mode": 493,
-        "sha256": "eaeba1d2788aa5b74d2db69d68ec0504bff26d1491b1bb86be5daed9f4228ff1",
-        "size": 139952
+        "sha256": "2f9f667391c8b864b7c60aa8529163e55f8f58bc98805329036f06f4d2aa134c",
+        "size": 139904
       },
       "Python.xcframework/macos-arm64_x86_64/Python.framework/Versions/3.13/lib/python3.13/lib-dynload/_random.cpython-313-darwin.so": {
         "kind": "file",
         "mode": 493,
-        "sha256": "7205e3ee0532a817e35edd3cfb6bba8625cc4a48978ab633ebe3d25122abeb6f",
-        "size": 139056
+        "sha256": "5a114caa31956260aaf2ae7f3a6bbc3669393c2c02c1d633176b258867453b8d",
+        "size": 139008
       },
       "Python.xcframework/macos-arm64_x86_64/Python.framework/Versions/3.13/lib/python3.13/lib-dynload/_scproxy.cpython-313-darwin.so": {
         "kind": "file",
         "mode": 493,
-        "sha256": "ce81f7ca65f690f3b23e6d113da432cbe1bc392fdc8b5646bd5ba1e973cf4a70",
-        "size": 137552
+        "sha256": "1c6eec6cea1aea5d9a4aeaa358ddf1f450b31a667e15343a416382a7cc01ff2c",
+        "size": 137504
       },
       "Python.xcframework/macos-arm64_x86_64/Python.framework/Versions/3.13/lib/python3.13/lib-dynload/_sha1.cpython-313-darwin.so": {
         "kind": "file",
         "mode": 493,
-        "sha256": "53b69b03e2418428a866b5a2264aef8f913636afc5b3f78f0f397ca2ddb39597",
-        "size": 138992
+        "sha256": "6b453083a3d368e34e878ac3b3926be295aeaf2e2dbd22537c0dd476e2b25c44",
+        "size": 138960
       },
       "Python.xcframework/macos-arm64_x86_64/Python.framework/Versions/3.13/lib/python3.13/lib-dynload/_sha2.cpython-313-darwin.so": {
         "kind": "file",
         "mode": 493,
-        "sha256": "a50fd0d3784c7787f6a2c6140011f7b850afbed9f044c4bdbefe03dadc74513d",
-        "size": 191104
+        "sha256": "9db575cdafedfe31cf335aded7d282c96c3c6d6b127f55251c34b1a206c4f926",
+        "size": 191056
       },
       "Python.xcframework/macos-arm64_x86_64/Python.framework/Versions/3.13/lib/python3.13/lib-dynload/_sha3.cpython-313-darwin.so": {
         "kind": "file",
         "mode": 493,
-        "sha256": "8865248c6c71c71984cbee8437b65250f053dcde759dab7a721a3162ee6dac1b",
-        "size": 157904
+        "sha256": "c09b663ab30ddb842d652fc514f286f3739f0506f404d5aee7e969297eefb2bc",
+        "size": 157856
       },
       "Python.xcframework/macos-arm64_x86_64/Python.framework/Versions/3.13/lib/python3.13/lib-dynload/_socket.cpython-313-darwin.so": {
         "kind": "file",
         "mode": 493,
-        "sha256": "dddcf9c7f6a2bb3344d12383c6500eb6ecf070bd6b39c5bd7cf7308ba3959d83",
-        "size": 272752
+        "sha256": "daf0f26fd5497de3c45a3b25edcbbe7c704637542bf83107460e02d8cfe10691",
+        "size": 272704
       },
       "Python.xcframework/macos-arm64_x86_64/Python.framework/Versions/3.13/lib/python3.13/lib-dynload/_sqlite3.cpython-313-darwin.so": {
         "kind": "file",
         "mode": 493,
-        "sha256": "2596962dddc40ea1531499e2111b710d671268e76fe21c18b817d9792ff75c5c",
-        "size": 357536
+        "sha256": "e88427d1da649e074d179779a4989bcd2dcfacebf70476581585700e085f5729",
+        "size": 357472
       },
       "Python.xcframework/macos-arm64_x86_64/Python.framework/Versions/3.13/lib/python3.13/lib-dynload/_ssl.cpython-313-darwin.so": {
         "kind": "file",
         "mode": 493,
-        "sha256": "6590d7ab44154a92f6fb493c516c0a108c86522f4402d375b3e5cee530eced48",
-        "size": 483984
+        "sha256": "864a7b619db04fc4a3d99cd819364a1c3b5988115309c90003740d05e25400de",
+        "size": 483936
       },
       "Python.xcframework/macos-arm64_x86_64/Python.framework/Versions/3.13/lib/python3.13/lib-dynload/_statistics.cpython-313-darwin.so": {
         "kind": "file",
         "mode": 493,
-        "sha256": "bd7d1cba29c86abe1ad1a06c2417a9fd65c73abed6992e70793cf4504e34bc9b",
-        "size": 134896
+        "sha256": "0f96398662559b3390d18fa12b5e620d024d8fce37a785071c265a691af30494",
+        "size": 134848
       },
       "Python.xcframework/macos-arm64_x86_64/Python.framework/Versions/3.13/lib/python3.13/lib-dynload/_struct.cpython-313-darwin.so": {
         "kind": "file",
         "mode": 493,
-        "sha256": "614e229c51d1822d950d6c8d6230a1ddc65734e5b8609c8a600d149acf16649a",
-        "size": 201088
+        "sha256": "4aa71c037ba20d63df145aeaf69b5c73c48d4c7700f46c8464cbb818bdb90743",
+        "size": 201056
       },
       "Python.xcframework/macos-arm64_x86_64/Python.framework/Versions/3.13/lib/python3.13/lib-dynload/_uuid.cpython-313-darwin.so": {
         "kind": "file",
         "mode": 493,
-        "sha256": "681119e424549ed325395b08ace90a37f593ac5391c74a18608abf248906d6e6",
-        "size": 118320
+        "sha256": "3fb422c1426e4a5856bc943c0e0e111c51c623a5e1c46a59a3e8a1e236b04217",
+        "size": 118288
       },
       "Python.xcframework/macos-arm64_x86_64/Python.framework/Versions/3.13/lib/python3.13/lib-dynload/_xxtestfuzz.cpython-313-darwin.so": {
         "kind": "file",
         "mode": 493,
-        "sha256": "247dda15910b9c0e6cde3747f7bc74d026b026bd0b3b9f93bf8408ccffb6accc",
-        "size": 138288
+        "sha256": "67f322ed5baeeaf2eb01529f0e133c1dfd32f6536b5d9f7fec724d776c0d396e",
+        "size": 138240
       },
       "Python.xcframework/macos-arm64_x86_64/Python.framework/Versions/3.13/lib/python3.13/lib-dynload/_zoneinfo.cpython-313-darwin.so": {
         "kind": "file",
         "mode": 493,
-        "sha256": "ed7ef438a521d6b4a971348ba5600ef5b415ea733bdf42603adc5286035b58de",
-        "size": 176464
+        "sha256": "84641ec0719fd276268cd1cb4d9d1ab6e354b4134e366e89ac81b184a38910dc",
+        "size": 176432
       },
       "Python.xcframework/macos-arm64_x86_64/Python.framework/Versions/3.13/lib/python3.13/lib-dynload/array.cpython-313-darwin.so": {
         "kind": "file",
         "mode": 493,
-        "sha256": "59e52ad11b0673eab762118a3bb5d19af1cc0de09eec4f9888886a88ffedf90f",
-        "size": 236864
+        "sha256": "1fe78e20a897ae6f196b1bd3204b059f63e3ba2bc756018e7464a86c7e46ca74",
+        "size": 236832
       },
       "Python.xcframework/macos-arm64_x86_64/Python.framework/Versions/3.13/lib/python3.13/lib-dynload/binascii.cpython-313-darwin.so": {
         "kind": "file",
         "mode": 493,
-        "sha256": "17e649dd731a49251798c874a1225090401cdc9c1cb8be817c6e2ae9c7aea7f9",
-        "size": 172816
+        "sha256": "be5ba7b671d2e1f5b52692152be2c4838232994688da78dc2d383bb0a4c499b4",
+        "size": 172768
       },
       "Python.xcframework/macos-arm64_x86_64/Python.framework/Versions/3.13/lib/python3.13/lib-dynload/cmath.cpython-313-darwin.so": {
         "kind": "file",
         "mode": 493,
-        "sha256": "4ec4695706834842a59cd410a470b6eb985fdbc19a43a0a92ded4cbd254921ff",
-        "size": 173920
+        "sha256": "7b41327a1feafc170df521d5236ccf37cdc4352a934adf2552f10917bd1c8c4f",
+        "size": 173872
       },
       "Python.xcframework/macos-arm64_x86_64/Python.framework/Versions/3.13/lib/python3.13/lib-dynload/fcntl.cpython-313-darwin.so": {
         "kind": "file",
         "mode": 493,
-        "sha256": "c3dcd202719e96a4cc284e75ff79bc10984ab3cd8baaada280a4f43c3d36d781",
-        "size": 137280
+        "sha256": "93cc99d375c84cb5081a5df32266bfb0c9a6fed7a70d3b3ed34ba3029258e65f",
+        "size": 137232
       },
       "Python.xcframework/macos-arm64_x86_64/Python.framework/Versions/3.13/lib/python3.13/lib-dynload/grp.cpython-313-darwin.so": {
         "kind": "file",
         "mode": 493,
-        "sha256": "2c2a7fd45fc4398fd5eaf17303ca69fe2e19d3a70ba7ddd4789be67b6a1a2ef9",
-        "size": 137968
+        "sha256": "e85dd4b1ba36a43b6336af903df4bc83baa5990d4802d72ee319bc3f2d31c71b",
+        "size": 137920
       },
       "Python.xcframework/macos-arm64_x86_64/Python.framework/Versions/3.13/lib/python3.13/lib-dynload/math.cpython-313-darwin.so": {
         "kind": "file",
         "mode": 493,
-        "sha256": "53848cb174c07c92a2232e96b77032db84876dacb5d85eee5bb6f10f06251228",
-        "size": 232656
+        "sha256": "3bed692a18c9d7b5f2771eb81052db434aa2035c99907924e1b2d8a09801f71e",
+        "size": 232608
       },
       "Python.xcframework/macos-arm64_x86_64/Python.framework/Versions/3.13/lib/python3.13/lib-dynload/mmap.cpython-313-darwin.so": {
         "kind": "file",
         "mode": 493,
-        "sha256": "1e8a5f5650aa96358d3323aca0d1ec87bf96a1ce9dc52f2c43f77a90aaf69beb",
-        "size": 158000
+        "sha256": "9b47aea9aaea8206d0574b7c1a924dae4fe0f348aa6279e5f100f0852fb65aa5",
+        "size": 157952
       },
       "Python.xcframework/macos-arm64_x86_64/Python.framework/Versions/3.13/lib/python3.13/lib-dynload/pyexpat.cpython-313-darwin.so": {
         "kind": "file",
         "mode": 493,
-        "sha256": "0695ba23481ebc34a6d4521c624ecc7a3162cba2a34e582659812bc3147a8a36",
-        "size": 548048
+        "sha256": "0783cddcfeccace87e458b32d9a5b1055880fb1ab4ae2f7f086c52d2efe47280",
+        "size": 548000
       },
       "Python.xcframework/macos-arm64_x86_64/Python.framework/Versions/3.13/lib/python3.13/lib-dynload/readline.cpython-313-darwin.so": {
         "kind": "file",
         "mode": 493,
-        "sha256": "9b382819ea519206d82b7226a313ecb042e2f24444b6d5257debf263d6b99ff7",
-        "size": 181152
+        "sha256": "f475a720b8646648d3b729da49fb00eec9b17910cf4643d6a7133c2a7f5d3818",
+        "size": 181104
       },
       "Python.xcframework/macos-arm64_x86_64/Python.framework/Versions/3.13/lib/python3.13/lib-dynload/resource.cpython-313-darwin.so": {
         "kind": "file",
         "mode": 493,
-        "sha256": "37194257dfbdef40b486b2ca81af3238b8eccb8a62462e16ce8ccf7d785e4169",
-        "size": 138272
+        "sha256": "e9c4aa990969a71e0b3c00b34e766fac3ebf2517c8c8c5a107e59cb13d246dd6",
+        "size": 138224
       },
       "Python.xcframework/macos-arm64_x86_64/Python.framework/Versions/3.13/lib/python3.13/lib-dynload/select.cpython-313-darwin.so": {
         "kind": "file",
         "mode": 493,
-        "sha256": "24c9661a300abf45465424cacb329ac04662cc3c0573edf76d08c41f7ee9b6c4",
-        "size": 178016
+        "sha256": "edf104f9d2a4c155c6847fcd8b9a781893b6d850993840a9aadccbc4355d1a27",
+        "size": 177968
       },
       "Python.xcframework/macos-arm64_x86_64/Python.framework/Versions/3.13/lib/python3.13/lib-dynload/syslog.cpython-313-darwin.so": {
         "kind": "file",
         "mode": 493,
-        "sha256": "fee93ea669f12b7f90f9b469eaf080d75777127c86c26491a8e633d7cf3a91f4",
-        "size": 137280
+        "sha256": "a9ea41d1033d2d0e43872a354fadf5020a1985c9c702eba6c7db6aa499b84ba9",
+        "size": 137232
       },
       "Python.xcframework/macos-arm64_x86_64/Python.framework/Versions/3.13/lib/python3.13/lib-dynload/termios.cpython-313-darwin.so": {
         "kind": "file",
         "mode": 493,
-        "sha256": "e7eab04ca86abaad98fdd673c8d0942fce46846f0ec8b071b720641266e3d895",
-        "size": 155920
+        "sha256": "b3f24525295ee22e89df5bc80f877e1e0a5a234cf882b9c4577de64410a98f97",
+        "size": 155872
       },
       "Python.xcframework/macos-arm64_x86_64/Python.framework/Versions/3.13/lib/python3.13/lib-dynload/unicodedata.cpython-313-darwin.so": {
         "kind": "file",
         "mode": 493,
-        "sha256": "709d12855b1b58aa21d5b666b47029c90fd9ffd058ef85e10c8909532c3b8487",
-        "size": 1505392
+        "sha256": "62b7836526bc50ca2741d0a2156d8d8a51387e15a9aa281d0293ac50e178289b",
+        "size": 1505360
       },
       "Python.xcframework/macos-arm64_x86_64/Python.framework/Versions/3.13/lib/python3.13/lib-dynload/xxlimited.cpython-313-darwin.so": {
         "kind": "file",
         "mode": 493,
-        "sha256": "1be3958ab41f9ade40a9f3ce3e421bb726429a14bf6aa60ed98f3f8eeaa7ff6c",
-        "size": 137968
+        "sha256": "78ad90b0b8419387fe3595598afd566b67e897a275f6e1935d78d4f7778ffc81",
+        "size": 137920
       },
       "Python.xcframework/macos-arm64_x86_64/Python.framework/Versions/3.13/lib/python3.13/lib-dynload/xxlimited_35.cpython-313-darwin.so": {
         "kind": "file",
         "mode": 493,
-        "sha256": "c542e18601255f4c91a8680d47ab9e23bc79d779a37ba499a1b7c5a6113aca33",
-        "size": 137184
+        "sha256": "425bcaa1eca57c20b42aa6ea2734cda0174320c15936f4dd246617e6687fcaeb",
+        "size": 137136
       },
       "Python.xcframework/macos-arm64_x86_64/Python.framework/Versions/3.13/lib/python3.13/lib-dynload/xxsubtype.cpython-313-darwin.so": {
         "kind": "file",
         "mode": 493,
-        "sha256": "d478b97fe46b27b9b704d703d999da3a3450cc44de1164de2d3017b5489517cd",
-        "size": 136224
+        "sha256": "d218909e0e053a1b3ab2a7a645d2561b1eb301b92b7272d5fde3117ee1b699f7",
+        "size": 136160
       },
       "Python.xcframework/macos-arm64_x86_64/Python.framework/Versions/3.13/lib/python3.13/lib-dynload/zlib.cpython-313-darwin.so": {
         "kind": "file",
         "mode": 493,
-        "sha256": "60b8675a964f30a12b3e248cb657d25d9ad9470d858f20f522fdd5bfe45c61b9",
-        "size": 197376
+        "sha256": "339d19c67b414a8d3a5e696c38a20c38801499ad808526edd3fc0101bcaea6aa",
+        "size": 197344
       },
       "Python.xcframework/macos-arm64_x86_64/Python.framework/Versions/3.13/lib/python3.13/linecache.py": {
         "kind": "file",
@@ -9504,50 +9504,50 @@
       "SwiftPythonAudioInterop.xcframework/macos-arm64_x86_64/Headers/SwiftPythonAudioInterop.swiftmodule/arm64-apple-macos.private.swiftinterface": {
         "kind": "file",
         "mode": 420,
-        "sha256": "aafbe0fdfbac925db47ae827b146de879503fffabcfcd4aa558baf3d67669314",
-        "size": 50884
+        "sha256": "96a48e6e98c7cd2786e75e3b8eeefaa5636365bf2b3831081b74fab36e235ef2",
+        "size": 50932
       },
       "SwiftPythonAudioInterop.xcframework/macos-arm64_x86_64/Headers/SwiftPythonAudioInterop.swiftmodule/arm64-apple-macos.swiftdoc": {
         "kind": "file",
         "mode": 420,
-        "sha256": "c6f68f0b15259afcb4d7014f331b47cc0f9656c205d9b2ba40ea357789b96dde",
-        "size": 29560
+        "sha256": "ee050fc447ded02bd4dce2b1ec95faae0c70b7cd4ba59875fb92040ba30256dc",
+        "size": 29556
       },
       "SwiftPythonAudioInterop.xcframework/macos-arm64_x86_64/Headers/SwiftPythonAudioInterop.swiftmodule/arm64-apple-macos.swiftinterface": {
         "kind": "file",
         "mode": 420,
-        "sha256": "aafbe0fdfbac925db47ae827b146de879503fffabcfcd4aa558baf3d67669314",
-        "size": 50884
+        "sha256": "96a48e6e98c7cd2786e75e3b8eeefaa5636365bf2b3831081b74fab36e235ef2",
+        "size": 50932
       },
       "SwiftPythonAudioInterop.xcframework/macos-arm64_x86_64/Headers/SwiftPythonAudioInterop.swiftmodule/arm64-apple-macos.swiftmodule": {
         "kind": "file",
         "mode": 420,
-        "sha256": "5123117d00490836bf4588c06070a05b85871fada555f63b90265b4595dd371a",
-        "size": 647820
+        "sha256": "7dc773962302fe51bf4b9771128c8e8ad6028c4364767dd824775da1bfabdd40",
+        "size": 176824
       },
       "SwiftPythonAudioInterop.xcframework/macos-arm64_x86_64/Headers/SwiftPythonAudioInterop.swiftmodule/x86_64-apple-macos.private.swiftinterface": {
         "kind": "file",
         "mode": 420,
-        "sha256": "0dacedeb38228670343848fdcfa9a0da0da2f62f822d81798a14a74c6a52cf93",
-        "size": 50885
+        "sha256": "749b6a69653150f6dc486bc968794f52323c656596923b415fb751bccb367ded",
+        "size": 50933
       },
       "SwiftPythonAudioInterop.xcframework/macos-arm64_x86_64/Headers/SwiftPythonAudioInterop.swiftmodule/x86_64-apple-macos.swiftdoc": {
         "kind": "file",
         "mode": 420,
-        "sha256": "1a264d9495271dbcb3f8536d8a9573feb73bab20a4020cbe0fc42a32f53d74d2",
-        "size": 29560
+        "sha256": "bfbfab7bd321ed6289105faa9c501926a531c79adb9e761e25dce817df04aa34",
+        "size": 29556
       },
       "SwiftPythonAudioInterop.xcframework/macos-arm64_x86_64/Headers/SwiftPythonAudioInterop.swiftmodule/x86_64-apple-macos.swiftinterface": {
         "kind": "file",
         "mode": 420,
-        "sha256": "0dacedeb38228670343848fdcfa9a0da0da2f62f822d81798a14a74c6a52cf93",
-        "size": 50885
+        "sha256": "749b6a69653150f6dc486bc968794f52323c656596923b415fb751bccb367ded",
+        "size": 50933
       },
       "SwiftPythonAudioInterop.xcframework/macos-arm64_x86_64/Headers/SwiftPythonAudioInterop.swiftmodule/x86_64-apple-macos.swiftmodule": {
         "kind": "file",
         "mode": 420,
-        "sha256": "4ea1e4c264e2f857006e627fdbf3fce4017c505d1cbebe9fc42288cab61302fa",
-        "size": 647820
+        "sha256": "a58d32a4f3e9ecbefb63e192ae4fa697db975f6524bb4057366b5be0ea4f92ef",
+        "size": 176824
       },
       "SwiftPythonAudioInterop.xcframework/macos-arm64_x86_64/SwiftPythonAudioInterop.swiftmodule": {
         "kind": "directory",
@@ -9556,62 +9556,62 @@
       "SwiftPythonAudioInterop.xcframework/macos-arm64_x86_64/SwiftPythonAudioInterop.swiftmodule/arm64-apple-macos.private.swiftinterface": {
         "kind": "file",
         "mode": 420,
-        "sha256": "aafbe0fdfbac925db47ae827b146de879503fffabcfcd4aa558baf3d67669314",
-        "size": 50884
+        "sha256": "96a48e6e98c7cd2786e75e3b8eeefaa5636365bf2b3831081b74fab36e235ef2",
+        "size": 50932
       },
       "SwiftPythonAudioInterop.xcframework/macos-arm64_x86_64/SwiftPythonAudioInterop.swiftmodule/arm64-apple-macos.swiftdoc": {
         "kind": "file",
         "mode": 420,
-        "sha256": "c6f68f0b15259afcb4d7014f331b47cc0f9656c205d9b2ba40ea357789b96dde",
-        "size": 29560
+        "sha256": "ee050fc447ded02bd4dce2b1ec95faae0c70b7cd4ba59875fb92040ba30256dc",
+        "size": 29556
       },
       "SwiftPythonAudioInterop.xcframework/macos-arm64_x86_64/SwiftPythonAudioInterop.swiftmodule/arm64-apple-macos.swiftinterface": {
         "kind": "file",
         "mode": 420,
-        "sha256": "aafbe0fdfbac925db47ae827b146de879503fffabcfcd4aa558baf3d67669314",
-        "size": 50884
+        "sha256": "96a48e6e98c7cd2786e75e3b8eeefaa5636365bf2b3831081b74fab36e235ef2",
+        "size": 50932
       },
       "SwiftPythonAudioInterop.xcframework/macos-arm64_x86_64/SwiftPythonAudioInterop.swiftmodule/arm64-apple-macos.swiftmodule": {
         "kind": "file",
         "mode": 420,
-        "sha256": "5123117d00490836bf4588c06070a05b85871fada555f63b90265b4595dd371a",
-        "size": 647820
+        "sha256": "7dc773962302fe51bf4b9771128c8e8ad6028c4364767dd824775da1bfabdd40",
+        "size": 176824
       },
       "SwiftPythonAudioInterop.xcframework/macos-arm64_x86_64/SwiftPythonAudioInterop.swiftmodule/x86_64-apple-macos.private.swiftinterface": {
         "kind": "file",
         "mode": 420,
-        "sha256": "0dacedeb38228670343848fdcfa9a0da0da2f62f822d81798a14a74c6a52cf93",
-        "size": 50885
+        "sha256": "749b6a69653150f6dc486bc968794f52323c656596923b415fb751bccb367ded",
+        "size": 50933
       },
       "SwiftPythonAudioInterop.xcframework/macos-arm64_x86_64/SwiftPythonAudioInterop.swiftmodule/x86_64-apple-macos.swiftdoc": {
         "kind": "file",
         "mode": 420,
-        "sha256": "1a264d9495271dbcb3f8536d8a9573feb73bab20a4020cbe0fc42a32f53d74d2",
-        "size": 29560
+        "sha256": "bfbfab7bd321ed6289105faa9c501926a531c79adb9e761e25dce817df04aa34",
+        "size": 29556
       },
       "SwiftPythonAudioInterop.xcframework/macos-arm64_x86_64/SwiftPythonAudioInterop.swiftmodule/x86_64-apple-macos.swiftinterface": {
         "kind": "file",
         "mode": 420,
-        "sha256": "0dacedeb38228670343848fdcfa9a0da0da2f62f822d81798a14a74c6a52cf93",
-        "size": 50885
+        "sha256": "749b6a69653150f6dc486bc968794f52323c656596923b415fb751bccb367ded",
+        "size": 50933
       },
       "SwiftPythonAudioInterop.xcframework/macos-arm64_x86_64/SwiftPythonAudioInterop.swiftmodule/x86_64-apple-macos.swiftmodule": {
         "kind": "file",
         "mode": 420,
-        "sha256": "4ea1e4c264e2f857006e627fdbf3fce4017c505d1cbebe9fc42288cab61302fa",
-        "size": 647820
+        "sha256": "a58d32a4f3e9ecbefb63e192ae4fa697db975f6524bb4057366b5be0ea4f92ef",
+        "size": 176824
       },
       "SwiftPythonAudioInterop.xcframework/macos-arm64_x86_64/libSwiftPythonAudioInterop-universal.a": {
         "kind": "file",
         "mode": 420,
-        "sha256": "3993c1305ba36fece647e9a6feef37f077cd8d205a8d807fd72a848a32c55ceb",
-        "size": 6821560
+        "sha256": "e02e52eb0a0d478a944548fdeed778ab9f61d8be4138d44214e1b4fbc55c282b",
+        "size": 6410760
       },
       "SwiftPythonAudioProbe": {
         "kind": "file",
         "mode": 493,
-        "sha256": "672e5bbf865015a2b178341e4d4d1dc0d553979fa55e0e69c3ea9284e938e131",
-        "size": 20260448
+        "sha256": "54ddba3926a019e79b452b1c9a1537d775f9a19174c408f7c5e07dae7c5e931a",
+        "size": 20443184
       },
       "SwiftPythonEngine.xcframework": {
         "kind": "directory",
@@ -9688,8 +9688,8 @@
       "SwiftPythonEngine.xcframework/macos-arm64_x86_64/SwiftPythonEngine.framework/Versions/A/SwiftPythonEngine": {
         "kind": "file",
         "mode": 493,
-        "sha256": "9d5b31654159d2d41e487c605c7198bca0773925bdf0a6cd1114cc0ae98c8e53",
-        "size": 4224288
+        "sha256": "a4df45c6858fee0337585620dcafbbb1496e38e9a670fd228d34f013656be267",
+        "size": 4189440
       },
       "SwiftPythonEngine.xcframework/macos-arm64_x86_64/SwiftPythonEngine.framework/Versions/A/_CodeSignature": {
         "kind": "directory",
@@ -9736,50 +9736,50 @@
       "SwiftPythonMetalInterop.xcframework/macos-arm64_x86_64/Headers/SwiftPythonMetalInterop.swiftmodule/arm64-apple-macos.private.swiftinterface": {
         "kind": "file",
         "mode": 420,
-        "sha256": "65bc1cc3eb83ede2a3b2c68e344ceb1b1fcf05a092c78da0d6727bf5c8f1a9d6",
-        "size": 10013
+        "sha256": "342dcbf9d4e926849c11ec334a13cebac596801fc7332195b7eece08746e6886",
+        "size": 10061
       },
       "SwiftPythonMetalInterop.xcframework/macos-arm64_x86_64/Headers/SwiftPythonMetalInterop.swiftmodule/arm64-apple-macos.swiftdoc": {
         "kind": "file",
         "mode": 420,
-        "sha256": "98ae10956e66fe28260a5d69f3e12b3394b57517c7e780cef99d76328db527a9",
-        "size": 8108
+        "sha256": "64305d8829dbd05f4d2ee1db8cf0cb1185c3c5046383ae2c42fc2265c222fe2e",
+        "size": 8104
       },
       "SwiftPythonMetalInterop.xcframework/macos-arm64_x86_64/Headers/SwiftPythonMetalInterop.swiftmodule/arm64-apple-macos.swiftinterface": {
         "kind": "file",
         "mode": 420,
-        "sha256": "65bc1cc3eb83ede2a3b2c68e344ceb1b1fcf05a092c78da0d6727bf5c8f1a9d6",
-        "size": 10013
+        "sha256": "342dcbf9d4e926849c11ec334a13cebac596801fc7332195b7eece08746e6886",
+        "size": 10061
       },
       "SwiftPythonMetalInterop.xcframework/macos-arm64_x86_64/Headers/SwiftPythonMetalInterop.swiftmodule/arm64-apple-macos.swiftmodule": {
         "kind": "file",
         "mode": 420,
-        "sha256": "67f77361393a740660155fc7f86347e46f569a60f98e82162974a52bb3dcf4b3",
-        "size": 83840
+        "sha256": "85aae000f453fef491c1c2ec18208038a9ac4a3e1a96358db3406be3809f4e56",
+        "size": 57460
       },
       "SwiftPythonMetalInterop.xcframework/macos-arm64_x86_64/Headers/SwiftPythonMetalInterop.swiftmodule/x86_64-apple-macos.private.swiftinterface": {
         "kind": "file",
         "mode": 420,
-        "sha256": "cd3a59215ffcc61656aa7c709fcc99e583e4b8b0f450b3bbe0db7fd8add344b5",
-        "size": 10014
+        "sha256": "87a8e932ba54b18f827007bb3c117ac8841c63f319bda2d888807739b433d891",
+        "size": 10062
       },
       "SwiftPythonMetalInterop.xcframework/macos-arm64_x86_64/Headers/SwiftPythonMetalInterop.swiftmodule/x86_64-apple-macos.swiftdoc": {
         "kind": "file",
         "mode": 420,
-        "sha256": "2322289809f9d383524c04507519144a24bd4326ff9abd4cdfe7dd6b526c8533",
-        "size": 8108
+        "sha256": "7978a1f4806b97bf53b877967bbd999a715eeba07d5098c89552333884677c5c",
+        "size": 8104
       },
       "SwiftPythonMetalInterop.xcframework/macos-arm64_x86_64/Headers/SwiftPythonMetalInterop.swiftmodule/x86_64-apple-macos.swiftinterface": {
         "kind": "file",
         "mode": 420,
-        "sha256": "cd3a59215ffcc61656aa7c709fcc99e583e4b8b0f450b3bbe0db7fd8add344b5",
-        "size": 10014
+        "sha256": "87a8e932ba54b18f827007bb3c117ac8841c63f319bda2d888807739b433d891",
+        "size": 10062
       },
       "SwiftPythonMetalInterop.xcframework/macos-arm64_x86_64/Headers/SwiftPythonMetalInterop.swiftmodule/x86_64-apple-macos.swiftmodule": {
         "kind": "file",
         "mode": 420,
-        "sha256": "35066552f3347bf43eba2b3494579126e3ac245637759cdce1034ac2f6a6f978",
-        "size": 83840
+        "sha256": "198653e700047e20e8f2d02a344c383cebe806c884ebd3ef5169a8439e52bf8e",
+        "size": 57460
       },
       "SwiftPythonMetalInterop.xcframework/macos-arm64_x86_64/SwiftPythonMetalInterop.swiftmodule": {
         "kind": "directory",
@@ -9788,56 +9788,56 @@
       "SwiftPythonMetalInterop.xcframework/macos-arm64_x86_64/SwiftPythonMetalInterop.swiftmodule/arm64-apple-macos.private.swiftinterface": {
         "kind": "file",
         "mode": 420,
-        "sha256": "65bc1cc3eb83ede2a3b2c68e344ceb1b1fcf05a092c78da0d6727bf5c8f1a9d6",
-        "size": 10013
+        "sha256": "342dcbf9d4e926849c11ec334a13cebac596801fc7332195b7eece08746e6886",
+        "size": 10061
       },
       "SwiftPythonMetalInterop.xcframework/macos-arm64_x86_64/SwiftPythonMetalInterop.swiftmodule/arm64-apple-macos.swiftdoc": {
         "kind": "file",
         "mode": 420,
-        "sha256": "98ae10956e66fe28260a5d69f3e12b3394b57517c7e780cef99d76328db527a9",
-        "size": 8108
+        "sha256": "64305d8829dbd05f4d2ee1db8cf0cb1185c3c5046383ae2c42fc2265c222fe2e",
+        "size": 8104
       },
       "SwiftPythonMetalInterop.xcframework/macos-arm64_x86_64/SwiftPythonMetalInterop.swiftmodule/arm64-apple-macos.swiftinterface": {
         "kind": "file",
         "mode": 420,
-        "sha256": "65bc1cc3eb83ede2a3b2c68e344ceb1b1fcf05a092c78da0d6727bf5c8f1a9d6",
-        "size": 10013
+        "sha256": "342dcbf9d4e926849c11ec334a13cebac596801fc7332195b7eece08746e6886",
+        "size": 10061
       },
       "SwiftPythonMetalInterop.xcframework/macos-arm64_x86_64/SwiftPythonMetalInterop.swiftmodule/arm64-apple-macos.swiftmodule": {
         "kind": "file",
         "mode": 420,
-        "sha256": "67f77361393a740660155fc7f86347e46f569a60f98e82162974a52bb3dcf4b3",
-        "size": 83840
+        "sha256": "85aae000f453fef491c1c2ec18208038a9ac4a3e1a96358db3406be3809f4e56",
+        "size": 57460
       },
       "SwiftPythonMetalInterop.xcframework/macos-arm64_x86_64/SwiftPythonMetalInterop.swiftmodule/x86_64-apple-macos.private.swiftinterface": {
         "kind": "file",
         "mode": 420,
-        "sha256": "cd3a59215ffcc61656aa7c709fcc99e583e4b8b0f450b3bbe0db7fd8add344b5",
-        "size": 10014
+        "sha256": "87a8e932ba54b18f827007bb3c117ac8841c63f319bda2d888807739b433d891",
+        "size": 10062
       },
       "SwiftPythonMetalInterop.xcframework/macos-arm64_x86_64/SwiftPythonMetalInterop.swiftmodule/x86_64-apple-macos.swiftdoc": {
         "kind": "file",
         "mode": 420,
-        "sha256": "2322289809f9d383524c04507519144a24bd4326ff9abd4cdfe7dd6b526c8533",
-        "size": 8108
+        "sha256": "7978a1f4806b97bf53b877967bbd999a715eeba07d5098c89552333884677c5c",
+        "size": 8104
       },
       "SwiftPythonMetalInterop.xcframework/macos-arm64_x86_64/SwiftPythonMetalInterop.swiftmodule/x86_64-apple-macos.swiftinterface": {
         "kind": "file",
         "mode": 420,
-        "sha256": "cd3a59215ffcc61656aa7c709fcc99e583e4b8b0f450b3bbe0db7fd8add344b5",
-        "size": 10014
+        "sha256": "87a8e932ba54b18f827007bb3c117ac8841c63f319bda2d888807739b433d891",
+        "size": 10062
       },
       "SwiftPythonMetalInterop.xcframework/macos-arm64_x86_64/SwiftPythonMetalInterop.swiftmodule/x86_64-apple-macos.swiftmodule": {
         "kind": "file",
         "mode": 420,
-        "sha256": "35066552f3347bf43eba2b3494579126e3ac245637759cdce1034ac2f6a6f978",
-        "size": 83840
+        "sha256": "198653e700047e20e8f2d02a344c383cebe806c884ebd3ef5169a8439e52bf8e",
+        "size": 57460
       },
       "SwiftPythonMetalInterop.xcframework/macos-arm64_x86_64/libSwiftPythonMetalInterop-universal.a": {
         "kind": "file",
         "mode": 420,
-        "sha256": "6d989b965e03b8e6347b177d195696da22e7f1d7a8c343ba1111509d2f7ebc38",
-        "size": 474152
+        "sha256": "a1a12bd6dcf374134dd123dbb3ada8be924b4c1f3b028bbecd163254b2a57fea",
+        "size": 448320
       },
       "SwiftPythonRuntime.xcframework": {
         "kind": "directory",
@@ -9870,50 +9870,50 @@
       "SwiftPythonRuntime.xcframework/macos-arm64_x86_64/Headers/SwiftPythonRuntime.swiftmodule/arm64-apple-macos.private.swiftinterface": {
         "kind": "file",
         "mode": 420,
-        "sha256": "e1da138442333a3c6f2acba3ce492c2d800148b9966672a5a3e52e920ec0521f",
-        "size": 268101
+        "sha256": "1c324ed5ea69c6298b87b5eca8f457cefa19049e889fc75db72e437a5587157b",
+        "size": 272383
       },
       "SwiftPythonRuntime.xcframework/macos-arm64_x86_64/Headers/SwiftPythonRuntime.swiftmodule/arm64-apple-macos.swiftdoc": {
         "kind": "file",
         "mode": 420,
-        "sha256": "59882f5e8c4f5bc8750a34b0c678da1368819b2df46cd64928bf96e7cd40a3df",
-        "size": 279020
+        "sha256": "fbedac90a0505a5e5010fe81de410aa80ab182e59d57bf2d2e6bd5d8567dc44d",
+        "size": 281412
       },
       "SwiftPythonRuntime.xcframework/macos-arm64_x86_64/Headers/SwiftPythonRuntime.swiftmodule/arm64-apple-macos.swiftinterface": {
         "kind": "file",
         "mode": 420,
-        "sha256": "e1da138442333a3c6f2acba3ce492c2d800148b9966672a5a3e52e920ec0521f",
-        "size": 268101
+        "sha256": "1c324ed5ea69c6298b87b5eca8f457cefa19049e889fc75db72e437a5587157b",
+        "size": 272383
       },
       "SwiftPythonRuntime.xcframework/macos-arm64_x86_64/Headers/SwiftPythonRuntime.swiftmodule/arm64-apple-macos.swiftmodule": {
         "kind": "file",
         "mode": 420,
-        "sha256": "98da7c073d13938806bffd650652b867e24849b4702c4d89e2529ca40c90ed35",
-        "size": 2662440
+        "sha256": "663aa300f1afdd402ec231a9778333043ed3e91ea1f2c0e2e4eb4fc900a52e88",
+        "size": 1031916
       },
       "SwiftPythonRuntime.xcframework/macos-arm64_x86_64/Headers/SwiftPythonRuntime.swiftmodule/x86_64-apple-macos.private.swiftinterface": {
         "kind": "file",
         "mode": 420,
-        "sha256": "f240e34dfef8326419fbae2b62a1af1854021dfce3e2477ca7ccfb5a333aa362",
-        "size": 268102
+        "sha256": "59145772232652231a6ea09b6fb7e0efdf2d27452a7d834e3d1c8bebfcea93a1",
+        "size": 272384
       },
       "SwiftPythonRuntime.xcframework/macos-arm64_x86_64/Headers/SwiftPythonRuntime.swiftmodule/x86_64-apple-macos.swiftdoc": {
         "kind": "file",
         "mode": 420,
-        "sha256": "6d0f98e197c2b0142f6ebb996f30b10c1c3b85ef6aa9d9e7daa4a1275affc809",
-        "size": 279020
+        "sha256": "21f0e950185294e275a3e083e9504fdd861cf6deaf1192f75b1a83de7cad42a7",
+        "size": 281412
       },
       "SwiftPythonRuntime.xcframework/macos-arm64_x86_64/Headers/SwiftPythonRuntime.swiftmodule/x86_64-apple-macos.swiftinterface": {
         "kind": "file",
         "mode": 420,
-        "sha256": "f240e34dfef8326419fbae2b62a1af1854021dfce3e2477ca7ccfb5a333aa362",
-        "size": 268102
+        "sha256": "59145772232652231a6ea09b6fb7e0efdf2d27452a7d834e3d1c8bebfcea93a1",
+        "size": 272384
       },
       "SwiftPythonRuntime.xcframework/macos-arm64_x86_64/Headers/SwiftPythonRuntime.swiftmodule/x86_64-apple-macos.swiftmodule": {
         "kind": "file",
         "mode": 420,
-        "sha256": "6a2b0b13d44aa62fd6fd0ae9209da9736dec5e0be0fdac667c9f6e72992a16b6",
-        "size": 2662440
+        "sha256": "811680e28b48b6e4903824e98759bf30f79c5c48ac4618f33f903bcb6751d692",
+        "size": 1031916
       },
       "SwiftPythonRuntime.xcframework/macos-arm64_x86_64/SwiftPythonRuntime.swiftmodule": {
         "kind": "directory",
@@ -9922,62 +9922,62 @@
       "SwiftPythonRuntime.xcframework/macos-arm64_x86_64/SwiftPythonRuntime.swiftmodule/arm64-apple-macos.private.swiftinterface": {
         "kind": "file",
         "mode": 420,
-        "sha256": "e1da138442333a3c6f2acba3ce492c2d800148b9966672a5a3e52e920ec0521f",
-        "size": 268101
+        "sha256": "1c324ed5ea69c6298b87b5eca8f457cefa19049e889fc75db72e437a5587157b",
+        "size": 272383
       },
       "SwiftPythonRuntime.xcframework/macos-arm64_x86_64/SwiftPythonRuntime.swiftmodule/arm64-apple-macos.swiftdoc": {
         "kind": "file",
         "mode": 420,
-        "sha256": "59882f5e8c4f5bc8750a34b0c678da1368819b2df46cd64928bf96e7cd40a3df",
-        "size": 279020
+        "sha256": "fbedac90a0505a5e5010fe81de410aa80ab182e59d57bf2d2e6bd5d8567dc44d",
+        "size": 281412
       },
       "SwiftPythonRuntime.xcframework/macos-arm64_x86_64/SwiftPythonRuntime.swiftmodule/arm64-apple-macos.swiftinterface": {
         "kind": "file",
         "mode": 420,
-        "sha256": "e1da138442333a3c6f2acba3ce492c2d800148b9966672a5a3e52e920ec0521f",
-        "size": 268101
+        "sha256": "1c324ed5ea69c6298b87b5eca8f457cefa19049e889fc75db72e437a5587157b",
+        "size": 272383
       },
       "SwiftPythonRuntime.xcframework/macos-arm64_x86_64/SwiftPythonRuntime.swiftmodule/arm64-apple-macos.swiftmodule": {
         "kind": "file",
         "mode": 420,
-        "sha256": "98da7c073d13938806bffd650652b867e24849b4702c4d89e2529ca40c90ed35",
-        "size": 2662440
+        "sha256": "663aa300f1afdd402ec231a9778333043ed3e91ea1f2c0e2e4eb4fc900a52e88",
+        "size": 1031916
       },
       "SwiftPythonRuntime.xcframework/macos-arm64_x86_64/SwiftPythonRuntime.swiftmodule/x86_64-apple-macos.private.swiftinterface": {
         "kind": "file",
         "mode": 420,
-        "sha256": "f240e34dfef8326419fbae2b62a1af1854021dfce3e2477ca7ccfb5a333aa362",
-        "size": 268102
+        "sha256": "59145772232652231a6ea09b6fb7e0efdf2d27452a7d834e3d1c8bebfcea93a1",
+        "size": 272384
       },
       "SwiftPythonRuntime.xcframework/macos-arm64_x86_64/SwiftPythonRuntime.swiftmodule/x86_64-apple-macos.swiftdoc": {
         "kind": "file",
         "mode": 420,
-        "sha256": "6d0f98e197c2b0142f6ebb996f30b10c1c3b85ef6aa9d9e7daa4a1275affc809",
-        "size": 279020
+        "sha256": "21f0e950185294e275a3e083e9504fdd861cf6deaf1192f75b1a83de7cad42a7",
+        "size": 281412
       },
       "SwiftPythonRuntime.xcframework/macos-arm64_x86_64/SwiftPythonRuntime.swiftmodule/x86_64-apple-macos.swiftinterface": {
         "kind": "file",
         "mode": 420,
-        "sha256": "f240e34dfef8326419fbae2b62a1af1854021dfce3e2477ca7ccfb5a333aa362",
-        "size": 268102
+        "sha256": "59145772232652231a6ea09b6fb7e0efdf2d27452a7d834e3d1c8bebfcea93a1",
+        "size": 272384
       },
       "SwiftPythonRuntime.xcframework/macos-arm64_x86_64/SwiftPythonRuntime.swiftmodule/x86_64-apple-macos.swiftmodule": {
         "kind": "file",
         "mode": 420,
-        "sha256": "6a2b0b13d44aa62fd6fd0ae9209da9736dec5e0be0fdac667c9f6e72992a16b6",
-        "size": 2662440
+        "sha256": "811680e28b48b6e4903824e98759bf30f79c5c48ac4618f33f903bcb6751d692",
+        "size": 1031916
       },
       "SwiftPythonRuntime.xcframework/macos-arm64_x86_64/libRuntime-universal.a": {
         "kind": "file",
         "mode": 420,
-        "sha256": "cafe2af849994d4930a32f13dee20913ff4b4306da2980d8422ffa6ac3129477",
-        "size": 37447728
+        "sha256": "4f729c50d669c696cf96c3e8a43fa39c3e3a2146a4fef60b385c6a295baea320",
+        "size": 36161424
       },
       "SwiftPythonWorker": {
         "kind": "file",
         "mode": 493,
-        "sha256": "f04f2012ee8c13cfa66b4970323e68cf31ee9a590669a95de2068f7f276fe3e5",
-        "size": 18924672
+        "sha256": "381d15c89fea7cbbe90a51fbae29b10ff21beeaac37a483bff132c0c3f4227b7",
+        "size": 19156784
       },
       "SwiftPythonWorkerService.xcframework": {
         "kind": "directory",
@@ -10010,50 +10010,50 @@
       "SwiftPythonWorkerService.xcframework/macos-arm64_x86_64/Headers/SwiftPythonWorkerService.swiftmodule/arm64-apple-macos.private.swiftinterface": {
         "kind": "file",
         "mode": 420,
-        "sha256": "0a5cb4a79c1609a2d784fa65d8b8f576086471122aeb9655be7e7cab6d04b575",
-        "size": 1200
+        "sha256": "1398c64a7ff3d3d6e06a2657aef14038e4be4f56b375fc782d109a120938c9d8",
+        "size": 1248
       },
       "SwiftPythonWorkerService.xcframework/macos-arm64_x86_64/Headers/SwiftPythonWorkerService.swiftmodule/arm64-apple-macos.swiftdoc": {
         "kind": "file",
         "mode": 420,
-        "sha256": "f683bee815863568c6482cc5315c2e52244494e62bcce8f8cac51ae4a50e39e3",
-        "size": 3348
+        "sha256": "b35276b948056c4418d16c00e93574e672bc2a916ccaee89597e8cbc049e3e8b",
+        "size": 3344
       },
       "SwiftPythonWorkerService.xcframework/macos-arm64_x86_64/Headers/SwiftPythonWorkerService.swiftmodule/arm64-apple-macos.swiftinterface": {
         "kind": "file",
         "mode": 420,
-        "sha256": "0a5cb4a79c1609a2d784fa65d8b8f576086471122aeb9655be7e7cab6d04b575",
-        "size": 1200
+        "sha256": "1398c64a7ff3d3d6e06a2657aef14038e4be4f56b375fc782d109a120938c9d8",
+        "size": 1248
       },
       "SwiftPythonWorkerService.xcframework/macos-arm64_x86_64/Headers/SwiftPythonWorkerService.swiftmodule/arm64-apple-macos.swiftmodule": {
         "kind": "file",
         "mode": 420,
-        "sha256": "fcf0e72e729d3331f9b01d300074244b8483b5b80327ad1424b6b0a70b095415",
-        "size": 319380
+        "sha256": "a27ba8dc72fb8b4832076c08116863c3e92c84e0ab41c46a02d48e750ae8e7f0",
+        "size": 24956
       },
       "SwiftPythonWorkerService.xcframework/macos-arm64_x86_64/Headers/SwiftPythonWorkerService.swiftmodule/x86_64-apple-macos.private.swiftinterface": {
         "kind": "file",
         "mode": 420,
-        "sha256": "595937e805506e6bf884f5ad6e145ba4789695cc60eb565334f9c14e5e5580ad",
-        "size": 1201
+        "sha256": "cd385de0fc2ff63c74132371f9e63d34bb3b6caaecc2ed183493d3eaa75eb14a",
+        "size": 1249
       },
       "SwiftPythonWorkerService.xcframework/macos-arm64_x86_64/Headers/SwiftPythonWorkerService.swiftmodule/x86_64-apple-macos.swiftdoc": {
         "kind": "file",
         "mode": 420,
-        "sha256": "bd4555f11b9f93a09796662242206fbffc82ec9ce8e463af8248597c0274d92a",
-        "size": 3348
+        "sha256": "9b5a0609ef0e8ba928c2766f87072e5d9abcdd936de23cd8665bdd390fa49d3d",
+        "size": 3344
       },
       "SwiftPythonWorkerService.xcframework/macos-arm64_x86_64/Headers/SwiftPythonWorkerService.swiftmodule/x86_64-apple-macos.swiftinterface": {
         "kind": "file",
         "mode": 420,
-        "sha256": "595937e805506e6bf884f5ad6e145ba4789695cc60eb565334f9c14e5e5580ad",
-        "size": 1201
+        "sha256": "cd385de0fc2ff63c74132371f9e63d34bb3b6caaecc2ed183493d3eaa75eb14a",
+        "size": 1249
       },
       "SwiftPythonWorkerService.xcframework/macos-arm64_x86_64/Headers/SwiftPythonWorkerService.swiftmodule/x86_64-apple-macos.swiftmodule": {
         "kind": "file",
         "mode": 420,
-        "sha256": "c4903698e8409c85371ab7141a7f54fc0569ee3163fd7d3962526cd50b85a835",
-        "size": 319380
+        "sha256": "8ed691b502cc7c3909fd57288c9a45e67c04d647259d5c7dedbc35a317760391",
+        "size": 24956
       },
       "SwiftPythonWorkerService.xcframework/macos-arm64_x86_64/SwiftPythonWorkerService.swiftmodule": {
         "kind": "directory",
@@ -10062,56 +10062,56 @@
       "SwiftPythonWorkerService.xcframework/macos-arm64_x86_64/SwiftPythonWorkerService.swiftmodule/arm64-apple-macos.private.swiftinterface": {
         "kind": "file",
         "mode": 420,
-        "sha256": "0a5cb4a79c1609a2d784fa65d8b8f576086471122aeb9655be7e7cab6d04b575",
-        "size": 1200
+        "sha256": "1398c64a7ff3d3d6e06a2657aef14038e4be4f56b375fc782d109a120938c9d8",
+        "size": 1248
       },
       "SwiftPythonWorkerService.xcframework/macos-arm64_x86_64/SwiftPythonWorkerService.swiftmodule/arm64-apple-macos.swiftdoc": {
         "kind": "file",
         "mode": 420,
-        "sha256": "f683bee815863568c6482cc5315c2e52244494e62bcce8f8cac51ae4a50e39e3",
-        "size": 3348
+        "sha256": "b35276b948056c4418d16c00e93574e672bc2a916ccaee89597e8cbc049e3e8b",
+        "size": 3344
       },
       "SwiftPythonWorkerService.xcframework/macos-arm64_x86_64/SwiftPythonWorkerService.swiftmodule/arm64-apple-macos.swiftinterface": {
         "kind": "file",
         "mode": 420,
-        "sha256": "0a5cb4a79c1609a2d784fa65d8b8f576086471122aeb9655be7e7cab6d04b575",
-        "size": 1200
+        "sha256": "1398c64a7ff3d3d6e06a2657aef14038e4be4f56b375fc782d109a120938c9d8",
+        "size": 1248
       },
       "SwiftPythonWorkerService.xcframework/macos-arm64_x86_64/SwiftPythonWorkerService.swiftmodule/arm64-apple-macos.swiftmodule": {
         "kind": "file",
         "mode": 420,
-        "sha256": "fcf0e72e729d3331f9b01d300074244b8483b5b80327ad1424b6b0a70b095415",
-        "size": 319380
+        "sha256": "a27ba8dc72fb8b4832076c08116863c3e92c84e0ab41c46a02d48e750ae8e7f0",
+        "size": 24956
       },
       "SwiftPythonWorkerService.xcframework/macos-arm64_x86_64/SwiftPythonWorkerService.swiftmodule/x86_64-apple-macos.private.swiftinterface": {
         "kind": "file",
         "mode": 420,
-        "sha256": "595937e805506e6bf884f5ad6e145ba4789695cc60eb565334f9c14e5e5580ad",
-        "size": 1201
+        "sha256": "cd385de0fc2ff63c74132371f9e63d34bb3b6caaecc2ed183493d3eaa75eb14a",
+        "size": 1249
       },
       "SwiftPythonWorkerService.xcframework/macos-arm64_x86_64/SwiftPythonWorkerService.swiftmodule/x86_64-apple-macos.swiftdoc": {
         "kind": "file",
         "mode": 420,
-        "sha256": "bd4555f11b9f93a09796662242206fbffc82ec9ce8e463af8248597c0274d92a",
-        "size": 3348
+        "sha256": "9b5a0609ef0e8ba928c2766f87072e5d9abcdd936de23cd8665bdd390fa49d3d",
+        "size": 3344
       },
       "SwiftPythonWorkerService.xcframework/macos-arm64_x86_64/SwiftPythonWorkerService.swiftmodule/x86_64-apple-macos.swiftinterface": {
         "kind": "file",
         "mode": 420,
-        "sha256": "595937e805506e6bf884f5ad6e145ba4789695cc60eb565334f9c14e5e5580ad",
-        "size": 1201
+        "sha256": "cd385de0fc2ff63c74132371f9e63d34bb3b6caaecc2ed183493d3eaa75eb14a",
+        "size": 1249
       },
       "SwiftPythonWorkerService.xcframework/macos-arm64_x86_64/SwiftPythonWorkerService.swiftmodule/x86_64-apple-macos.swiftmodule": {
         "kind": "file",
         "mode": 420,
-        "sha256": "c4903698e8409c85371ab7141a7f54fc0569ee3163fd7d3962526cd50b85a835",
-        "size": 319380
+        "sha256": "8ed691b502cc7c3909fd57288c9a45e67c04d647259d5c7dedbc35a317760391",
+        "size": 24956
       },
       "SwiftPythonWorkerService.xcframework/macos-arm64_x86_64/libSwiftPythonWorkerService-universal.a": {
         "kind": "file",
         "mode": 420,
-        "sha256": "c695663bc00ed55defa2d35cdd40b3ae713811698f363161820564b74d96ab19",
-        "size": 4532872
+        "sha256": "5086bb25df4eab6f61229dca4c424ac72b167a38a7b4bb21bc40fb711fe0bd92",
+        "size": 4258752
       },
       "VMWorker": {
         "kind": "directory",
@@ -10233,6 +10233,6 @@
     ]
   },
   "schemaVersion": 1,
-  "sourceRevision": "1b3deae3ac8b56c6251d8c72610ceede16d4579c",
+  "sourceRevision": "5b910faa69d77ed23c2e520e492c5a09819d6e10",
   "sourceTreeState": "clean"
 }

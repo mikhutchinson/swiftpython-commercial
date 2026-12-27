@@ -1,4 +1,4 @@
-#!/Users/mikhutchinson/.codex/worktrees/runtime-0-7-1/SwiftPython/Artifacts/qualification-0.7.1/cpython/Frameworks/Python.framework/Versions/3.13/bin/python3.13
+#!/Users/mikhutchinson/Library/Developer/SwiftPythonReleases/preview8-072/native/Frameworks/Python.framework/Versions/3.13/bin/python3.13
 # -*- python -*-
 
 # Keep this script in sync with python-config.sh.in
