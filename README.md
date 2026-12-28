@@ -8,16 +8,16 @@ SwiftPython includes Python 3.13, so your users do not need to install Python.
 
 [Get started](docs/api-guide/) · [Examples](Examples/) ·
 Product page: [SwiftPython](https://swiftpython.dev/) ·
-[Download 0.7.2](https://github.com/mikhutchinson/swiftpython-commercial/releases/tag/v0.7.2)
+[Download 0.8.0](https://github.com/mikhutchinson/swiftpython-commercial/releases/tag/v0.8.0)
 
 ## Make your first call
 
-Add the package in Xcode with **Exact Version** `0.7.2`, or use SwiftPM:
+Add the package in Xcode with **Exact Version** `0.8.0`, or use SwiftPM:
 
 ```swift
 .package(
     url: "https://github.com/mikhutchinson/swiftpython-commercial.git",
-    exact: "0.7.2"
+    exact: "0.8.0"
 )
 ```
 
@@ -73,6 +73,14 @@ Examples/IrisDemo/scripts/build_app.sh --open
 
 The example builders download their dependencies and create development apps
 that run offline. [See both examples and their prerequisites.](Examples/)
+
+## What’s new in 0.8.0
+
+SwiftPythonMetalInterop now lets a Python worker run Metal compute through its host. The app selects the device and grants a catalog of kernels or explicitly allows trusted source compilation for one result call. Existing calls keep their permissions.
+
+For cooperating workers, use `transfer: .mapped(capacity: 20 << 20)` on the host's `makeScope` call. Python can write directly into `metal.empty` buffers through `buffer.view(writable=True)`. Release the view and all slices before dispatch. Read completed results with `buffer.view()`. Mapped mode requires shared storage. The default still copies, and conversions to Python bytes or lists can copy.
+
+Update the Swift package, embedded worker and any guest helpers together. Rebuild your client after changing the pin.
 
 ## What’s new in 0.7.2
 
@@ -163,7 +171,7 @@ orphan cleanup remains available. Public APIs are unchanged.
 Preview 1.1 fixes concurrent duplex writes, session completion and cleanup,
 and stale responses after worker replacement. Public APIs are unchanged. [Mac and iPad duplex benchmarks](https://swiftpython.dev/benchmarks/duplex/).
 
-Current release: `0.7.2`. [Distribution verification](docs/distribution-verification.md).
+Current release: `0.8.0`. [Distribution verification](docs/distribution-verification.md).
 
 ## Preview 1
 

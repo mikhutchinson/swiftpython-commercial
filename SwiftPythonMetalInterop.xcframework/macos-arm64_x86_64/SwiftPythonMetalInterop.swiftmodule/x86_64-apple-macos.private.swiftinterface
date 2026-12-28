@@ -1,6 +1,6 @@
 // swift-interface-format-version: 1.0
 // swift-compiler-version: Apple Swift version 6.4.4 (swiftlang-6.4.4.3.6 clang-2100.5.3.3)
-// swift-module-flags: -target x86_64-apple-macos15.0 -enable-objc-interop -enable-library-evolution -language-mode 6 -O -enable-experimental-feature DebugDescriptionMacro -module-name SwiftPythonMetalInterop -package-name swiftpython
+// swift-module-flags: -target x86_64-apple-macos15.0 -enable-objc-interop -enable-library-evolution -language-mode 6 -O -enable-experimental-feature DebugDescriptionMacro -module-name SwiftPythonMetalInterop -package-name mac_source
 // swift-module-flags-ignorable:  -formal-cxx-interoperability-mode=off -interface-compiler-version 6.4.4
 import Darwin
 import Foundation
@@ -10,6 +10,165 @@ import SwiftPythonRuntime
 import _Concurrency
 import _StringProcessing
 import _SwiftConcurrencyShims
+public enum MetalComputeError : Swift.Error, Swift.Equatable, Swift.Sendable {
+  case invalidConfiguration, denied, revoked, scopeAlreadyUsed, deviceUnavailable
+  case busy, limitExceeded, invalidBinding, staleResource, conflict, ineligible, mappingUnavailable
+  case invalidRequest, cancelled, waitTimeout, commandFailed, unfinishedWork
+  public static func == (a: SwiftPythonMetalInterop.MetalComputeError, b: SwiftPythonMetalInterop.MetalComputeError) -> Swift.Bool
+  public func hash(into hasher: inout Swift.Hasher)
+  public var hashValue: Swift.Int {
+    get
+  }
+}
+public enum MetalScalar : Swift.String, Swift.Sendable, Swift.Codable, Swift.CaseIterable {
+  case uint8, uint32, int32, float32
+  public init?(rawValue: Swift.String)
+  public typealias AllCases = [SwiftPythonMetalInterop.MetalScalar]
+  public typealias RawValue = Swift.String
+  nonisolated public static var allCases: [SwiftPythonMetalInterop.MetalScalar] {
+    get
+  }
+  public var rawValue: Swift.String {
+    get
+  }
+}
+public struct MetalBufferBinding : Swift.Hashable, Swift.Sendable, Swift.Codable {
+  public static func read(_ type: SwiftPythonMetalInterop.MetalScalar) -> SwiftPythonMetalInterop.MetalBufferBinding
+  public static func write(_ type: SwiftPythonMetalInterop.MetalScalar) -> SwiftPythonMetalInterop.MetalBufferBinding
+  public static func readWrite(_ type: SwiftPythonMetalInterop.MetalScalar) -> SwiftPythonMetalInterop.MetalBufferBinding
+  public static func == (a: SwiftPythonMetalInterop.MetalBufferBinding, b: SwiftPythonMetalInterop.MetalBufferBinding) -> Swift.Bool
+  public func encode(to encoder: any Swift.Encoder) throws
+  public func hash(into hasher: inout Swift.Hasher)
+  public var hashValue: Swift.Int {
+    get
+  }
+  public init(from decoder: any Swift.Decoder) throws
+}
+public struct MetalKernelCatalog : @unchecked Swift.Sendable {
+  public struct Kernel : Swift.Sendable {
+    public init(name: Swift.String, function: Swift.String, bindings: [SwiftPythonMetalInterop.MetalBufferBinding])
+  }
+  public init(library: any Metal.MTLLibrary, kernels: [SwiftPythonMetalInterop.MetalKernelCatalog.Kernel]) throws
+}
+public struct MetalComputeLimits : Swift.Sendable {
+  public static let standard: SwiftPythonMetalInterop.MetalComputeLimits
+  public let maxBufferBytes: Swift.Int
+  public let maxResidentBytes: Swift.Int
+  public let maxThreads: Swift.Int
+  public let maxDispatches: Swift.Int
+  public init(maxBufferBytes: Swift.Int = 32 << 20, maxResidentBytes: Swift.Int = 96 << 20, maxThreads: Swift.Int = 8_388_608, maxDispatches: Swift.Int = 256)
+}
+final public class MetalComputeEligibility : @unchecked Swift.Sendable {
+  public init(active: Swift.Bool = false)
+  final public func setActive(_ active: Swift.Bool)
+  final public var isActive: Swift.Bool {
+    get
+  }
+  @objc deinit
+}
+public enum MetalComputePermission : Swift.Hashable, Swift.Sendable {
+  case compileSource
+  case kernel(Swift.String)
+  public static func == (a: SwiftPythonMetalInterop.MetalComputePermission, b: SwiftPythonMetalInterop.MetalComputePermission) -> Swift.Bool
+  public func hash(into hasher: inout Swift.Hasher)
+  public var hashValue: Swift.Int {
+    get
+  }
+}
+public enum MetalComputeTransfer : Swift.Sendable {
+  case copy
+  case mapped(capacity: Swift.Int)
+}
+public enum MetalSourcePolicy : Swift.Sendable {
+  case disabled, trusted
+  public static func == (a: SwiftPythonMetalInterop.MetalSourcePolicy, b: SwiftPythonMetalInterop.MetalSourcePolicy) -> Swift.Bool
+  public func hash(into hasher: inout Swift.Hasher)
+  public var hashValue: Swift.Int {
+    get
+  }
+}
+final public class MetalComputeService : @unchecked Swift.Sendable {
+  public init(device: any Metal.MTLDevice, eligibility: SwiftPythonMetalInterop.MetalComputeEligibility, catalog: SwiftPythonMetalInterop.MetalKernelCatalog? = nil, sourcePolicy: SwiftPythonMetalInterop.MetalSourcePolicy = .disabled, limits: SwiftPythonMetalInterop.MetalComputeLimits = .standard) throws
+  final public func makeScope(allowing permissions: Swift.Set<SwiftPythonMetalInterop.MetalComputePermission>, limits: SwiftPythonMetalInterop.MetalComputeLimits? = nil, transfer: SwiftPythonMetalInterop.MetalComputeTransfer = .copy) throws -> SwiftPythonMetalInterop.MetalComputeScope
+  final public func revoke()
+  @objc deinit
+}
+public struct MetalComputeSnapshot : Swift.Sendable {
+  public var compilations: Swift.Int {
+    get
+  }
+  public var submitted: Swift.Int {
+    get
+  }
+  public var completed: Swift.Int {
+    get
+  }
+  public var failed: Swift.Int {
+    get
+  }
+  public var mappingAdopted: Swift.Bool {
+    get
+  }
+  public var mappedCapacity: Swift.Int {
+    get
+  }
+  public var mappedBufferBytes: Swift.Int {
+    get
+  }
+  public var mappedReadBytes: Swift.Int {
+    get
+  }
+  public var mappedWriteBytes: Swift.Int {
+    get
+  }
+  public var mappingReleased: Swift.Bool {
+    get
+  }
+  public var uploadedBytes: Swift.Int {
+    get
+  }
+  public var downloadedBytes: Swift.Int {
+    get
+  }
+  public var outstanding: Swift.Int {
+    get
+  }
+  public var unobserved: Swift.Int {
+    get
+  }
+  public var cancelled: Swift.Bool {
+    get
+  }
+  public var closed: Swift.Bool {
+    get
+  }
+  public var executionPID: Swift.Int32? {
+    get
+  }
+  public var deviceName: Swift.String? {
+    get
+  }
+  public var errorDomain: Swift.String? {
+    get
+  }
+  public var errorCode: Swift.Int? {
+    get
+  }
+}
+@_hasMissingDesignatedInitializers final public class MetalComputeScope : @unchecked Swift.Sendable {
+  final public func snapshot() -> SwiftPythonMetalInterop.MetalComputeSnapshot
+  final public func cancel()
+  final public func drain(until deadline: _Concurrency.ContinuousClock.Instant) async -> SwiftPythonMetalInterop.MetalComputeSnapshot
+  @objc deinit
+}
+extension SwiftPythonRuntime.PythonProcessPool {
+  nonisolated public func evalResult<T>(_ code: Swift.String, bindings: [Swift.String : SwiftPythonRuntime.PyHandle] = [:], metal: SwiftPythonMetalInterop.MetalComputeScope, timeout: Swift.Double? = nil, telemetry: SwiftPythonRuntime.ProcessPoolTelemetryContext? = nil) async throws -> T where T : SwiftPythonRuntime.PythonConvertible
+  nonisolated public func evalResult<T>(_ code: Swift.String, bindings: [Swift.String : SwiftPythonRuntime.PyHandle] = [:], worker: Swift.Int, metal: SwiftPythonMetalInterop.MetalComputeScope, timeout: Swift.Double? = nil, telemetry: SwiftPythonRuntime.ProcessPoolTelemetryContext? = nil) async throws -> T where T : SwiftPythonRuntime.PythonConvertible
+  nonisolated public func invokeResult<T>(module: Swift.String, function: Swift.String, args: [SwiftPythonRuntime.RemotePythonValue] = [], kwargs: [Swift.String : SwiftPythonRuntime.RemotePythonValue] = [:], metal: SwiftPythonMetalInterop.MetalComputeScope, timeout: Swift.Double? = nil, telemetry: SwiftPythonRuntime.ProcessPoolTelemetryContext? = nil) async throws -> T where T : SwiftPythonRuntime.PythonConvertible
+  nonisolated public func invokeResult<T>(module: Swift.String, function: Swift.String, args: [SwiftPythonRuntime.RemotePythonValue] = [], kwargs: [Swift.String : SwiftPythonRuntime.RemotePythonValue] = [:], worker: Swift.Int, metal: SwiftPythonMetalInterop.MetalComputeScope, timeout: Swift.Double? = nil, telemetry: SwiftPythonRuntime.ProcessPoolTelemetryContext? = nil) async throws -> T where T : SwiftPythonRuntime.PythonConvertible
+  nonisolated public func methodResult<T>(handle target: some HandleConvertible, name: Swift.String, args: [SwiftPythonRuntime.RemotePythonValue] = [], kwargs: [Swift.String : SwiftPythonRuntime.RemotePythonValue] = [:], metal: SwiftPythonMetalInterop.MetalComputeScope, timeout: Swift.Double? = nil, telemetry: SwiftPythonRuntime.ProcessPoolTelemetryContext? = nil) async throws -> T where T : SwiftPythonRuntime.PythonConvertible
+  nonisolated public func methodResult<T>(handle target: some HandleConvertible, name: Swift.String, args: [SwiftPythonRuntime.RemotePythonValue] = [], kwargs: [Swift.String : SwiftPythonRuntime.RemotePythonValue] = [:], worker: Swift.Int, metal: SwiftPythonMetalInterop.MetalComputeScope, timeout: Swift.Double? = nil, telemetry: SwiftPythonRuntime.ProcessPoolTelemetryContext? = nil) async throws -> T where T : SwiftPythonRuntime.PythonConvertible
+}
 public enum DuplexMetalFallbackReason : Swift.String, Swift.Sendable, Swift.Equatable {
   case explicitOwnedStorage
   case virtualMachineNoSharedArena
@@ -179,6 +338,12 @@ final public class DuplexMetalRegionPool : @unchecked Swift.Sendable {
   }
   @objc deinit
 }
+extension SwiftPythonMetalInterop.MetalComputeError : Swift.Hashable {}
+extension SwiftPythonMetalInterop.MetalScalar : Swift.Equatable {}
+extension SwiftPythonMetalInterop.MetalScalar : Swift.Hashable {}
+extension SwiftPythonMetalInterop.MetalScalar : Swift.RawRepresentable {}
+extension SwiftPythonMetalInterop.MetalSourcePolicy : Swift.Equatable {}
+extension SwiftPythonMetalInterop.MetalSourcePolicy : Swift.Hashable {}
 extension SwiftPythonMetalInterop.DuplexMetalFallbackReason : Swift.Hashable {}
 extension SwiftPythonMetalInterop.DuplexMetalFallbackReason : Swift.RawRepresentable {}
 extension SwiftPythonMetalInterop.DuplexMetalCopyStatus : Swift.Hashable {}
