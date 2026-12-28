@@ -8,16 +8,16 @@ SwiftPython includes Python 3.13, so your users do not need to install Python.
 
 [Get started](docs/api-guide/) · [Examples](Examples/) ·
 Product page: [SwiftPython](https://swiftpython.dev/) ·
-[Download 0.8.0](https://github.com/mikhutchinson/swiftpython-commercial/releases/tag/v0.8.0)
+[Download 0.8.1](https://github.com/mikhutchinson/swiftpython-commercial/releases/tag/v0.8.1)
 
 ## Make your first call
 
-Add the package in Xcode with **Exact Version** `0.8.0`, or use SwiftPM:
+Add the package in Xcode with **Exact Version** `0.8.1`, or use SwiftPM:
 
 ```swift
 .package(
     url: "https://github.com/mikhutchinson/swiftpython-commercial.git",
-    exact: "0.8.0"
+    exact: "0.8.1"
 )
 ```
 
@@ -73,6 +73,14 @@ Examples/IrisDemo/scripts/build_app.sh --open
 
 The example builders download their dependencies and create development apps
 that run offline. [See both examples and their prerequisites.](Examples/)
+
+## What’s new in 0.8.1
+
+Python workers can now dispatch exactly the threads their Metal kernels need. With trusted source, a grid of 2,048 threads can use a buffer of 208,364 elements without running extra threads. Each ordinary binding needs at least one scalar per thread. For a smaller lookup table or a fixed output, declare the exact shape, for example `metal.read("float32", shape=(2,))`. Keep shader indexing within that shape.
+
+Binding errors include the kernel, binding, shape, grid and reason where known. Inspect `metal.capabilities()`, `kernel.capabilities()` and `metal.memory()` for device limits and worker memory. After `job.wait()`, call `job.stats()` for GPU duration and submission-to-start latency where available. A retained host scope records the last memory sample and observed worker failures.
+
+Mapped buffers still support zero-copy access through `metal.empty` and `buffer.view()`. Release views before dispatch. Existing catalog bindings retain their exact shape checks. Update the Swift package and embedded worker together and rebuild your client.
 
 ## What’s new in 0.8.0
 
@@ -171,7 +179,7 @@ orphan cleanup remains available. Public APIs are unchanged.
 Preview 1.1 fixes concurrent duplex writes, session completion and cleanup,
 and stale responses after worker replacement. Public APIs are unchanged. [Mac and iPad duplex benchmarks](https://swiftpython.dev/benchmarks/duplex/).
 
-Current release: `0.8.0`. [Distribution verification](docs/distribution-verification.md).
+Current release: `0.8.1`. [Distribution verification](docs/distribution-verification.md).
 
 ## Preview 1
 

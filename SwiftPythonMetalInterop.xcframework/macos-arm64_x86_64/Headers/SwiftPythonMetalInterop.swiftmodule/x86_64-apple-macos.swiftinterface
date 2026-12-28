@@ -36,6 +36,9 @@ public struct MetalBufferBinding : Swift.Hashable, Swift.Sendable, Swift.Codable
   public static func read(_ type: SwiftPythonMetalInterop.MetalScalar) -> SwiftPythonMetalInterop.MetalBufferBinding
   public static func write(_ type: SwiftPythonMetalInterop.MetalScalar) -> SwiftPythonMetalInterop.MetalBufferBinding
   public static func readWrite(_ type: SwiftPythonMetalInterop.MetalScalar) -> SwiftPythonMetalInterop.MetalBufferBinding
+  public static func read(_ type: SwiftPythonMetalInterop.MetalScalar, shape: [Swift.Int]) -> SwiftPythonMetalInterop.MetalBufferBinding
+  public static func write(_ type: SwiftPythonMetalInterop.MetalScalar, shape: [Swift.Int]) -> SwiftPythonMetalInterop.MetalBufferBinding
+  public static func readWrite(_ type: SwiftPythonMetalInterop.MetalScalar, shape: [Swift.Int]) -> SwiftPythonMetalInterop.MetalBufferBinding
   public static func == (a: SwiftPythonMetalInterop.MetalBufferBinding, b: SwiftPythonMetalInterop.MetalBufferBinding) -> Swift.Bool
   public func encode(to encoder: any Swift.Encoder) throws
   public func hash(into hasher: inout Swift.Hasher)
@@ -94,6 +97,24 @@ final public class MetalComputeService : @unchecked Swift.Sendable {
   @objc deinit
 }
 public struct MetalComputeSnapshot : Swift.Sendable {
+  public var workerFootprintBytes: Swift.UInt64? {
+    get
+  }
+  public var workerHeadroomBytes: Swift.UInt64? {
+    get
+  }
+  public var workerHeadroomIsProcessLocal: Swift.Bool? {
+    get
+  }
+  public var workerSampleUptimeNanoseconds: Swift.UInt64? {
+    get
+  }
+  public var workerFailure: SwiftPythonRuntime.ProcessPoolErrorClassification? {
+    get
+  }
+  public var workerExitCode: Swift.Int32? {
+    get
+  }
   public var compilations: Swift.Int {
     get
   }
