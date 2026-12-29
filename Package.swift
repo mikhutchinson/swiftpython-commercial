@@ -39,36 +39,36 @@ let package = Package(
         ),
         .binaryTarget(
             name: "SwiftPythonWorkerService",
-            url: "https://github.com/mikhutchinson/swiftpython-commercial/releases/download/v0.8.1/SwiftPythonWorkerService.xcframework.zip",
-            checksum: "dfa66270dd6d92dd07833a39fe95f8c5e363cd807bcda75a5334ec5ca357cc01"
+            url: "https://github.com/mikhutchinson/swiftpython-commercial/releases/download/v0.8.2/SwiftPythonWorkerService.xcframework.zip",
+            checksum: "f1278b75eba13a6ca93dd200fa12f63800370a0042bf7d94dfb47a1f7868ecb4"
         ),
         .binaryTarget(
             name: "SwiftPythonRuntime",
-            url: "https://github.com/mikhutchinson/swiftpython-commercial/releases/download/v0.8.1/SwiftPythonRuntime.xcframework.zip",
-            checksum: "c0a1ba93e340f48926a5e2ae27b2e75e5642e5ed97881b24445491a32cb98982"
+            url: "https://github.com/mikhutchinson/swiftpython-commercial/releases/download/v0.8.2/SwiftPythonRuntime.xcframework.zip",
+            checksum: "5ebc3c69271f63bad89d62b705d3eede36b2cfea1e5c6086004c12ee72f409ed"
         ),
         // Link/embed dependency only. Deliberately absent from products.
         .binaryTarget(
             name: "SwiftPythonEngine",
-            url: "https://github.com/mikhutchinson/swiftpython-commercial/releases/download/v0.8.1/SwiftPythonEngine.xcframework.zip",
-            checksum: "281d2c4fbabfad728f4841f6cef8b7df7428aabdd901366a31d762595e4330cc"
+            url: "https://github.com/mikhutchinson/swiftpython-commercial/releases/download/v0.8.2/SwiftPythonEngine.xcframework.zip",
+            checksum: "ebba4e126eb57a6044996a4a7ca2a4f6bebcda6629eb4fe3af75188c85ad5ad8"
         ),
         // Private CPython runtime. Inclusion in each product makes Xcode embed
         // and sign it automatically; consumers install no system Python.
         .binaryTarget(
             name: "Python",
-            url: "https://github.com/mikhutchinson/swiftpython-commercial/releases/download/v0.8.1/Python.xcframework.zip",
-            checksum: "e93c5a534f717fcd7b5b5582631bc1e8f9aea1a3c482f104aa4245a995d925fd"
+            url: "https://github.com/mikhutchinson/swiftpython-commercial/releases/download/v0.8.2/Python.xcframework.zip",
+            checksum: "89cc7176989cb42ce9f27fa1ee7664af1bf620992b658b6a68c710ce645a354d"
         ),
         .binaryTarget(
             name: "SwiftPythonAudioInterop",
-            url: "https://github.com/mikhutchinson/swiftpython-commercial/releases/download/v0.8.1/SwiftPythonAudioInterop.xcframework.zip",
-            checksum: "cf2b5861d9734255dff4b3e31deef2f5061ff8d936c7ac306f197f5743611e0a"
+            url: "https://github.com/mikhutchinson/swiftpython-commercial/releases/download/v0.8.2/SwiftPythonAudioInterop.xcframework.zip",
+            checksum: "57606d22f543316263ec4a82dcc2a1ea81f12266cfbdef9bb5cdd902d6450c05"
         ),
         .binaryTarget(
             name: "SwiftPythonMetalInterop",
-            url: "https://github.com/mikhutchinson/swiftpython-commercial/releases/download/v0.8.1/SwiftPythonMetalInterop.xcframework.zip",
-            checksum: "946c2a0260e20a5c5636d5612d97c29627b7f5a6da3dab642292662334c9b637"
+            url: "https://github.com/mikhutchinson/swiftpython-commercial/releases/download/v0.8.2/SwiftPythonMetalInterop.xcframework.zip",
+            checksum: "cea7c7a78b20949a144c2fd7e6ff871d59b58c4a841b5ed1d83871463cf99e1a"
         ),
     ]
 )

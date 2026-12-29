@@ -8,16 +8,16 @@ SwiftPython includes Python 3.13, so your users do not need to install Python.
 
 [Get started](docs/api-guide/) · [Examples](Examples/) ·
 Product page: [SwiftPython](https://swiftpython.dev/) ·
-[Download 0.8.1](https://github.com/mikhutchinson/swiftpython-commercial/releases/tag/v0.8.1)
+[Download 0.8.2](https://github.com/mikhutchinson/swiftpython-commercial/releases/tag/v0.8.2)
 
 ## Make your first call
 
-Add the package in Xcode with **Exact Version** `0.8.1`, or use SwiftPM:
+Add the package in Xcode with **Exact Version** `0.8.2`, or use SwiftPM:
 
 ```swift
 .package(
     url: "https://github.com/mikhutchinson/swiftpython-commercial.git",
-    exact: "0.8.1"
+    exact: "0.8.2"
 )
 ```
 
@@ -73,6 +73,15 @@ Examples/IrisDemo/scripts/build_app.sh --open
 
 The example builders download their dependencies and create development apps
 that run offline. [See both examples and their prerequisites.](Examples/)
+
+## What’s new in 0.8.2
+
+SwiftPython 0.8.2 for macOS improves worker startup and recovery.
+
+- Startup, health checks and callback registration now wait asynchronously for worker replies.
+- A failed extension launch can release its reservation when the operating system reports that the exact launch exited. A timeout or an XPC disconnection alone cannot free a worker identity.
+- Capacity errors report the reserved and configured worker counts. Process pool diagnostics distinguish an interrupted launch from a confirmed exit of a running worker.
+- Scoped Metal operations preserve the caller’s task and cancellation across mixed Debug and optimized builds. Existing mapped buffers and worker protocol v6 remain supported.
 
 ## What’s new in 0.8.1
 
@@ -179,7 +188,7 @@ orphan cleanup remains available. Public APIs are unchanged.
 Preview 1.1 fixes concurrent duplex writes, session completion and cleanup,
 and stale responses after worker replacement. Public APIs are unchanged. [Mac and iPad duplex benchmarks](https://swiftpython.dev/benchmarks/duplex/).
 
-Current release: `0.8.1`. [Distribution verification](docs/distribution-verification.md).
+Current release: `0.8.2`. [Distribution verification](docs/distribution-verification.md).
 
 ## Preview 1
 

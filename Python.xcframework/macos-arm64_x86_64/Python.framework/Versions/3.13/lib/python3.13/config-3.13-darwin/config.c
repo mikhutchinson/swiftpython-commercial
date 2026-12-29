@@ -1,4 +1,4 @@
-/* Generated automatically from /Users/mikhutchinson/Library/Developer/SwiftPythonReleases/preview8-072/native/python-src/Python-3.13.17/Modules/config.c.in by makesetup. */
+/* Generated automatically from /Users/mikhutchinson/Library/Developer/SwiftPythonReleases/mac-082.Oe4GRR4V/cpython/python-src/Python-3.13.17/Modules/config.c.in by makesetup. */
 /* -*- C -*- ***********************************************
 Copyright (c) 2000, BeOpen.com.
 Copyright (c) 1995-2000, Corporation for National Research Initiatives.

@@ -1,6 +1,6 @@
 // swift-interface-format-version: 1.0
 // swift-compiler-version: Apple Swift version 6.4.4 (swiftlang-6.4.4.3.6 clang-2100.5.3.3)
-// swift-module-flags: -target x86_64-apple-macos15.0 -enable-objc-interop -enable-library-evolution -language-mode 6 -O -enable-experimental-feature DebugDescriptionMacro -module-name SwiftPythonRuntime -package-name mac_source
+// swift-module-flags: -target x86_64-apple-macos15.0 -enable-objc-interop -enable-library-evolution -language-mode 6 -O -enable-experimental-feature DebugDescriptionMacro -module-name SwiftPythonRuntime -package-name source
 // swift-module-flags-ignorable:  -formal-cxx-interoperability-mode=off -interface-compiler-version 6.4.4
 import CryptoKit
 import Darwin
@@ -1103,7 +1103,7 @@ final public class ProcessPoolDiagnostics : @unchecked Swift.Sendable {
     case waiting, acquiring, discovery, reserved, admissionRefused, launching, launchNotSubmitted
     case identityReceived, identityValidated, adopted, healthReplied, capabilitiesReceived
     case configured, connected, startupFailed, acquisitionFailed
-    case interrupted, invalidated, retirementRequested, exitConfirmed, unresolved, cleanupFailed
+    case interrupted, invalidated, retirementRequested, exitConfirmed, unresolved, cleanupFailed, launchExited
     case commandFailed, replacementFailed, replaced
     public init?(rawValue: Swift.String)
     public typealias RawValue = Swift.String
@@ -1545,6 +1545,9 @@ public struct ProcessPoolPythonException : Swift.Sendable, Swift.Equatable {
   public static func == (a: SwiftPythonRuntime.ProcessPoolPythonException, b: SwiftPythonRuntime.ProcessPoolPythonException) -> Swift.Bool
 }
 public struct ProcessPoolErrorDiagnostic : Swift.Sendable, Swift.Equatable {
+  public var capacity: SwiftPythonRuntime.ProcessPoolCapacityError? {
+    get
+  }
   public let classification: SwiftPythonRuntime.ProcessPoolErrorClassification
   public let workerID: Swift.Int?
   public let message: Swift.String
